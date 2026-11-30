@@ -1,7 +1,297 @@
 {
-  "last_updated": "2026-11-30T06:00:04.961774+00:00",
+  "last_updated": "2026-11-30T18:57:54.799531+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "827ea25f9a875e137981bb34fb320076",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behav...",
+      "published": "2026-11-30T17:53:41+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq2MJj90z6x4GleZm2EwZ9wESR69ASr1pqT3w3NTt7Lccx5iXdzU8yeikS9udkYPlhqQKNMk3AQgsukQKbKZgzTuQf1ILoob6fneDeHM8x6dagfTFNGqpMxIFmuAEf-_wV9aQSmzYkR3WX7XSwK2c9b6-ObgIs5rtf0pl84734pVhaphwYz3C_AZSeDH32/s1600/ai-models.jpg"
+    },
+    {
+      "id": "72177e9dc3a6db737b6afb3d8f1acc66",
+      "title": "Purgatorius : une application open source pour faire le ménage dans votre boîte Gmail",
+      "link": "https://www.it-connect.fr/purgatorius-nettoyer-gmail-open-source/",
+      "summary": "Purgatorius, une application open source gratuite, affiche votre boîte Gmail en carte interactive pour repérer et supprimer ce qui occupe le plus de place. Le post Purgatorius : une application open source pour faire ...",
+      "published": "2026-11-30T17:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "d93dac41f39650a262b4bf425a87ef85",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical i...",
+      "published": "2026-11-30T16:38:52+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuA97ApO38qgDS4eWumWTXoYFsY00GsioSdgwVmSmO9FIFfkbp1ttRVeUq18cogESoje8nK7WwlsRUS2aSNXxq8joaDOpeFObaN3YlZBm86aafqN5gPrylT_11tx08mjpVSaOLNzfv2qCItsqXQ9Ri_V2S6hFU2jxkvSezS1dLIsjxQUMcHm6fQnUR2_A/s1600/android-botnet.jpg"
+    },
+    {
+      "id": "031a8410fd25fa82d9678ab8d544dcaa",
+      "title": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
+      "link": "https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/",
+      "summary": "Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir. Le post Roc 0.1.0 : après huit ans de développement, ce langage foncti...",
+      "published": "2026-11-30T16:27:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "0a2b903bfae80cfe11e74e8f8bd90edb",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "published": "2026-11-30T16:20:14+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "4f503446ebcf7bb4ca0b187b78f14b5e",
+      "title": "Win4Wine - Le menu Démarrer de XP revient sous Linux",
+      "link": "https://korben.info/debian-skin-windows-xp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Win4Wine fait tourner le vrai explorer.exe de Windows XP comme bureau d'une Debian 13 et habille aussi les applis Linux. Quelle ISO il faut, le repli ReactOS, et pourquoi on l'essaie dans une VM.",
+      "published": "2026-11-30T16:09:57+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/debian-skin-windows-xp/debian-skin-windows-xp-1.webp"
+    },
+    {
+      "id": "f9c37ddf7cc190ed44d9eb2a5225bfcd",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it fo...",
+      "published": "2026-11-30T16:02:56+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg"
+    },
+    {
+      "id": "5b45f14f3a6322600ff83d3c861dbdc6",
+      "title": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
+      "link": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
+      "summary": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet...",
+      "published": "2026-11-30T15:38:19+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "1c7e87289499fd7c2a3961b05c4a3f6f",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can be...",
+      "published": "2026-11-30T15:16:38+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1600/rr.jpg"
+    },
+    {
+      "id": "327a7063586a1cd777f698270fb5bebf",
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations ne...",
+      "published": "2026-11-30T15:01:11+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "449657f8b64f7feba6af4ce7a0bb91e7",
+      "title": "SimCity 2000 en natif sur Mac Silicon, sans Rosetta",
+      "link": "https://korben.info/jeux-dos-gog-mac-dosbox.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "La version Mac de SimCity 2000 vendue par GOG embarque un DOSBox Intel de 2019 qui passe par Rosetta. Avec innoextract et DOSBox Staging, on lance plutôt l'installeur Windows du jeu en natif sur un Mac Apple Silicon. ...",
+      "published": "2026-11-30T13:11:13+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/jeux-dos-gog-mac-dosbox/jeux-dos-gog-mac-dosbox-1.jpg"
+    },
+    {
+      "id": "8b82a8c910e2a04dfaf084cc3b456864",
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+      "published": "2026-11-30T13:08:08+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "d8f53b752982dbb369dee32fedcd5b8a",
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+      "published": "2026-11-30T12:39:54+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "110f649f6bff31fd9d5e971d4e3ca2ba",
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login...",
+      "published": "2026-11-30T12:23:02+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg"
+    },
+    {
+      "id": "48ccadbdcdbf5834fca89d1f7248243d",
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing th...",
+      "published": "2026-11-30T12:04:14+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1600/CyberStrikeAI.jpg"
+    },
+    {
+      "id": "75b928c6e5e94dfffd0af73123d035d5",
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+      "published": "2026-11-30T11:24:10+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "0036d039836f9c31e0fa4e592c1e6d92",
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem up...",
+      "published": "2026-11-30T10:43:14+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s1600/rubygems.jpg"
+    },
+    {
+      "id": "831e56b9ea11edc2f7da07fd83771bf5",
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+      "published": "2026-11-30T10:10:14+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "ae9dedafa8ef8cb02986daa0930b837d",
+      "title": "Thermal Master P3 Lite - la caméra thermique pour smartphone qui va à l'essentiel",
+      "link": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "La Thermal Master P3 Lite, lancée fin octobre, est une caméra thermique USB-C pour smartphone moins chère que la P3. Elle garde la résolution de 256 × 192 pixels et 25 images par seconde, mais troque la bague de mise ...",
+      "published": "2026-11-30T09:55:56+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel-1.jpg"
+    },
+    {
+      "id": "e238fa04f64857d55acf10ea25db6d4a",
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+      "published": "2026-11-30T08:53:56+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "e20229643bfedac385a3d91eb9449493",
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto...",
+      "published": "2026-11-30T08:51:11+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg"
+    },
+    {
+      "id": "2d8e43645f03e0ee1704f5cc1133ff7a",
+      "title": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
+      "link": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
+      "summary": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent fa...",
+      "published": "2026-11-30T07:44:14+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "46597e1ce622f9984481dffc50685387",
+      "title": "Kapitsa - Le moteur LLM local super rapide pour Apple Silicon",
+      "link": "https://korben.info/kapitsa-inference-llm-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Kapitsa lance Claude Code, Codex ou opencode sur un modèle local de votre Mac et décode plus vite que les autres moteurs dans la plupart de ses propres mesures. Lancez-le en --private : par défaut, son serveur écoute ...",
+      "published": "2026-11-30T07:41:09+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/kapitsa-inference-llm-apple-silicon/kapitsa-inference-llm-apple-silicon-1.png"
+    },
+    {
+      "id": "cef8347a069b7d412066d811773c5c9b",
+      "title": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
+      "link": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
+      "summary": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti perme...",
+      "published": "2026-11-30T07:20:04+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "876e573d2c7472eb3300b345c7d22b37",
+      "title": "Bae - Pour vraiment piloter à distance le Monsieur Cuisine de Lidl",
+      "link": "https://korben.info/monsieur-cuisine-connect-bae-cuisine.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Bae, un fork open source de Toque, remplace l'appli du Monsieur Cuisine Connect de Lidl et en fait un serveur web : n'importe quel téléphone, iPhone compris, lance une recette que le robot enchaîne seul. Ce que ça fai...",
+      "published": "2026-11-30T07:11:58+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/monsieur-cuisine-connect-bae-cuisine/monsieur-cuisine-connect-bae-cuisine-1.webp"
+    },
+    {
+      "id": "339dd0352658472d23b65dac0473650d",
+      "title": "unkernel - 4 vrais usages pour un Linux en WebAssembly",
+      "link": "https://korben.info/unkernel-linux-webassembly.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "unkernel fait tourner le vrai noyau Linux en WebAssembly, dans un onglet ou dans Node, sans hyperviseur ni droits admin. Quatre usages testés sur Mac : le Linux jetable, un outil Linux sur vos fichiers, un serveur joi...",
+      "published": "2026-11-30T06:56:01+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/unkernel-linux-webassembly/unkernel-linux-webassembly-1.png"
+    },
+    {
+      "id": "1c16019a4dd1091d989d40cd6ef4103b",
+      "title": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
+      "link": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
+      "summary": "CVE-2026-125812 : une faille critique dans WP Rocket permet d'exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu'il faut savoir. Le post WP Rocket : cette faille critique (CVE-2026-125812...",
+      "published": "2026-11-30T06:27:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "13e25c103f07590807dfac0d5adc12f3",
+      "title": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
+      "link": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
+      "summary": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel. Le post Le gestionnaire de mots de passe pCloud Pass victi...",
+      "published": "2026-11-30T06:02:58+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "4067a117bcc963160b794b6e1688cd75",
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted commu...",
+      "published": "2026-11-30T05:46:07+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg"
+    },
     {
       "id": "616990697e3aea3e792a95ecc7f62c89",
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
@@ -53,16 +343,6 @@
       "image": "https://korben.info/cambodge-histoire-protectorat-khmers-rouges/cambodge-histoire-protectorat-khmers-rouges-1.jpg"
     },
     {
-      "id": "21c7603cc0aa014831d4f9629e36c8be",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "published": "2026-11-28T15:32:49+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "2642cf4872460bb7aa254f491166656a",
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
       "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -93,36 +373,6 @@
       "image": ""
     },
     {
-      "id": "7d1dde138b52e93e68a100854bba7884",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "published": "2026-11-27T19:26:04+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "c45d6dda9f12e4181cdc781d88418363",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "published": "2026-11-27T18:57:42+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "35001d51f5598c50f3ab9f6dae8b4216",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "published": "2026-11-27T17:06:13+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "1bbebd130514206dd074eef627d6251c",
       "title": "Windows Server 2025 : Microsoft corrige en urgence un bug d’écran bleu lié à la mise à jour de novembre",
       "link": "https://www.it-connect.fr/windows-server-2025-kb5138318-hotpatch-ecran-bleu/",
@@ -133,44 +383,14 @@
       "image": ""
     },
     {
-      "id": "d64780eb0377ba91fdb22c5301bd698a",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military...",
-      "published": "2026-11-27T16:36:11+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj19T-kU1dmVfKt2PtUQ2I25MGovj8kmv6lMkk6inlif4yLeezJS4kVRTvsARL5UkpTT66jYru6k2b5bmWfjjlkmG4JznSKmkmd4ldXcyxTw3xsU5nP6_jxfWMw9thW37m5usfr-eWAZBHq6bPuS613CIx9XgWxPcSVFcZVgz_9tWd5Nu8YWAxexuqcVPrN/s1600/data.jpg"
-    },
-    {
-      "id": "eb2f06f2c81229e87e9e669ddde79d6e",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "published": "2026-11-27T15:09:40+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "e471e04f50416755129478ce7dde711e",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, ...",
-      "published": "2026-11-27T15:00:10+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "05fd220bbffe48aa351b69431d62e258",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protect...",
-      "published": "2026-11-27T14:22:06+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
+      "id": "5317e2c72b26dd3e0f8fc51e258f044d",
+      "title": "Qu'est-ce que je fais en ce moment ?",
+      "link": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Dernière mise à jour : 27 novembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. Hello tout le monde, Je suis content de vous retrouver dans ce nouvel édito ! Car oui, il s'en est passé des...",
+      "published": "2026-11-27T14:35:38+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/now/now-1.png"
     },
     {
       "id": "9511f06980a44bba06eb457e492b4a24",
@@ -183,240 +403,50 @@
       "image": "https://korben.info/mini-kit-diagnostic-rapide-pc-windows/mini-kit-diagnostic-rapide-pc-windows-1.png"
     },
     {
-      "id": "4532140346289b585f18a4eb3b334575",
-      "title": "Obsidian Skills - Laissez votre agent IA ranger vos notes",
-      "link": "https://korben.info/obsidian-skills-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Les skills de Steph Ango deviennent un plugin officiel d'Obsidian pour Claude, ChatGPT ou Cursor. Votre agent apprend wikiliens, Bases et Canvas, et pilote l'app via la CLI depuis un agent local. Ce qu'il faut, ce qu'...",
-      "published": "2026-11-27T12:45:15+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/obsidian-skills-agents-ia/obsidian-skills-agents-ia-1.png"
-    },
-    {
-      "id": "51a32a25562a7ca821aaec718a7ec286",
-      "title": "Faux GTA 6 sur PC - Attention à cette commande mortelle",
-      "link": "https://korben.info/faux-gta-vi-pc-github-clickfix.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "De faux portages PC de GTA 6 sur GitHub et un faux client de streaming demandent de coller une commande qui installe un voleur de données. Les trois signaux qui trahissent le piège, et quoi faire si vous l'avez déjà l...",
-      "published": "2026-11-27T12:31:07+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/faux-gta-vi-pc-github-clickfix/faux-gta-vi-pc-github-clickfix-1.png"
-    },
-    {
-      "id": "60a8482fa04555b08337f98a6159a2fe",
-      "title": "AliasVault - Des alias mail qui ne quittent jamais votre coffre-fort",
-      "link": "https://korben.info/aliasvault-mots-de-passe-alias-email.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "AliasVault est un gestionnaire de mots de passe open source qui donne une adresse email à chaque compte et garde le courrier chiffré dans le coffre, sans rien transférer vers votre vraie boîte. Ce que ça change, ce qu...",
-      "published": "2026-11-27T11:54:38+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/aliasvault-mots-de-passe-alias-email/aliasvault-mots-de-passe-alias-email-1.jpg"
-    },
-    {
-      "id": "3a3c26de87b9cea1ee2d728c259b38f0",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to ...",
-      "published": "2026-11-27T11:49:34+00:00",
-      "source": "The Hacker News",
+      "id": "dab8b621b760bbcf1a7121d2899c7073",
+      "title": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
+      "summary": "Objet : Recommandations de sécurisation des liaisons inter-sites, à destination des clients de ces offres. Annexe : Liens et références Depuis plusieurs années, l’Agence nationale de la sécurité des systèmes d'informa...",
+      "published": "2026-11-25T00:00:00+00:00",
+      "source": "CERT-FR",
       "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpD815FTK1v-12AKbFYOz3fplAY5EWVRrb1mh5LOUSmUmG7u7mdgGnppCpL9-ZaG-3CyWm_2KP4icW3UY1Q3AYG6lEe03ezqY9Jx49mW9SC4D0JqiUhT-Rmet7lin7u1bHdyppzeay-bTKDty53IDUI_P9md3iUp5xaY-ko1U2uBRTkNdPhAVTYuW9hDmO/s1600/ms-store.png"
-    },
-    {
-      "id": "9c0c1b12fdb994019f4c6bab87a07372",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells ...",
-      "published": "2026-11-27T10:32:18+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivjmF6SycZfBA1Red5jxgerBNr4pe7i8jIwZyZkF20Kxvw__-2oD3cO1hKSCGGQRqncukvouxIx-6KBQdRf5jz9eXb80yFmNyTo2sOsmW2TEXS4irdH7uPvWfZh66zxIa9h0RixfLZtaKO3rSo_riHT9hfbyBGC1m_Y0_FWRu_M0EADEFFZmXFB_NG72Q/s1600/anecdotes.jpg"
-    },
-    {
-      "id": "541efeedb8e15f9e05a283c161a8169c",
-      "title": "Le patch qui pourrait débrider les iMac Retina sous Linux",
-      "link": "https://korben.info/linux-imac-ecrans-tuiles.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Une série de patchs AMDGPU réveillerait la seconde tuile des iMac Retina 4K et 5K à processeur Intel, pour leur rendre leur définition native sous Linux. Deux patchs sur trois sont appliqués, celui qui fait le travail...",
-      "published": "2026-11-27T09:44:17+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/linux-imac-ecrans-tuiles/linux-imac-ecrans-tuiles-1.png"
-    },
-    {
-      "id": "8dfcf6f17564958d93df17bff4e8fce5",
-      "title": "Danfoss, Mitel MiCollab, Juniper, Xen Orchestra : la CISA alerte sur 10 failles exploitées",
-      "link": "https://www.it-connect.fr/danfoss-mitel-juniper-xen-orchestra-10-failles-exploitees-cisa/",
-      "summary": "La CISA a ajouté 10 failles exploitées à son catalogue KEV : contrôleurs Danfoss, Mitel MiCollab, Juniper et Xen Orchestra. Voici les failles en question. Le post Danfoss, Mitel MiCollab, Juniper, Xen Orchestra : la C...",
-      "published": "2026-11-27T09:36:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
       "image": ""
     },
     {
-      "id": "e612ed6ea17872a76317c67d354d821d",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates tha...",
-      "published": "2026-11-27T09:29:30+00:00",
-      "source": "The Hacker News",
+      "id": "52ffcdcf60d027d20a139f835858afdb",
+      "title": "Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à...",
+      "published": "2026-11-25T00:00:00+00:00",
+      "source": "CERT-FR",
       "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSXVfewkMqSKHEHRrAVXFHFOsMisOpBVnJ_sWbNNQQXuSWTHU5Y8AZW18gdQq7eI5N4l1dXoeBXVuqGGNClEK0U55LHgLYUxmopN9JHaMrYtrt4QrtWmk3uIvX8FzE2jL7Rf-oOG2fiDzj4g99wYn1Ih9uAOmyD0DtWN7ZqkG5UTd3xRYSRnIurQuT437O/s1600/trojan.jpg"
-    },
-    {
-      "id": "56b0f4fd3906cbbab69a78384d1af943",
-      "title": "Le nouveau Clonezilla s’ouvre à ZFS et au clonage direct du RAID logiciel Linux",
-      "link": "https://www.it-connect.fr/clonezilla-live-3-3-5-3-zfs-mdraid/",
-      "summary": "Clonezilla Live 3.3.5-3 ajoute la prise en charge de ZFS, clone le RAID logiciel MDRAID de disque à disque et corrige des bugs risqués pour vos données. Le post Le nouveau Clonezilla s’ouvre à ZFS et au clonage direct...",
-      "published": "2026-11-27T08:55:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
       "image": ""
     },
     {
-      "id": "84e25d0045755e3508a12f34ecff28fb",
-      "title": "GLPI AI : découvrez comment l’IA peut aider vos techniciens au quotidien",
-      "link": "https://www.it-connect.fr/tuto-glpi-ai/",
-      "summary": "Tutoriel GLPI AI : installez le plugin, choisissez votre fournisseur d'IA, résumez vos tickets et branchez un client IA sur GLPI via le protocole MCP. Le post GLPI AI : découvrez comment l’IA peut aider vos technicien...",
-      "published": "2026-11-27T08:31:20+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
+      "id": "6035e528ab9e8eee33b8b1c953fd2cee",
+      "title": "Vulnérabilité dans Microsoft Office (25 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
+      "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "published": "2026-11-25T00:00:00+00:00",
+      "source": "CERT-FR",
+      "category": "cybersecurite",
       "image": ""
     },
     {
-      "id": "dd7420a20c789b02c836416913256103",
-      "title": "Black Friday 2026 : Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€",
-      "link": "https://www.it-connect.fr/bon-plan-les-licences-office-2021-et-windows-11-en-promotion/",
-      "summary": "Pour le Black Friday 2026, notre partenaire GoDeal24 propose une nouvelle salve de promotions sur les licences de produits Microsoft (Windows, Office, etc.) et d'autres logiciels. Le post Black Friday 2026 : Office 20...",
-      "published": "2026-11-27T08:30:31+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
+      "id": "57376b798c4baf10dff98cbbc6b03f6a",
+      "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un d...",
+      "published": "2026-11-25T00:00:00+00:00",
+      "source": "CERT-FR",
+      "category": "cybersecurite",
       "image": ""
-    },
-    {
-      "id": "929f774364453700624bdf72d851ad07",
-      "title": "Windows 11 au régime - Merci le prix de la RAM",
-      "link": "https://korben.info/windows-11-moins-de-ram.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "À Ignite, Microsoft relie ouvertement les économies de mémoire de Windows 11 à l'envolée du prix de la RAM : 360 Mo de moins pour Office, plus d'un demi-gigaoctet pour Defender, Purview et OneDrive. Ce qu'un PC 8 Go y...",
-      "published": "2026-11-27T08:27:26+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/windows-11-moins-de-ram/windows-11-moins-de-ram-1.png"
-    },
-    {
-      "id": "d569e0cf758d0397ebf456ecd02e9aa8",
-      "title": "Volvo veut des humanoïdes sur ses chaînes de production dès mi-2027",
-      "link": "https://korben.info/volvo-robots-humanoides-aeon-gand.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Volvo entraîne des robots AEON d'Hexagon dans son usine de Gand, par imitation, avant un pilote en 2027. Ce qu'ils savent faire, et pourquoi Leipzig dira vite ce que vaut le calendrier.",
-      "published": "2026-11-27T08:12:53+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/volvo-robots-humanoides-aeon-gand/volvo-robots-humanoides-aeon-gand-1.jpg"
-    },
-    {
-      "id": "25f37741c456a7a8d8e42dadca16593d",
-      "title": "GLPI 12 : voici les nouveautés de cette nouvelle version majeure",
-      "link": "https://www.it-connect.fr/glpi-12-nouveautes/",
-      "summary": "GLPI 12 refond la base de connaissances, contrôle les sessions et crée des OLA par groupe. Voici nos tests et les points à vérifier avant de migrer. Le post GLPI 12 : voici les nouveautés de cette nouvelle version maj...",
-      "published": "2026-11-27T08:00:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "8a19815d2045b8e6c4133ca3697e7287",
-      "title": "Drupal : après Fail2Install, une nouvelle faille critique déjà exploitée (CVE-2026-136716)",
-      "link": "https://www.it-connect.fr/drupal-fail2install-cve-2026-136716-faille-exploitee/",
-      "summary": "Une semaine après Fail2Install, Drupal a corrigé la CVE-2026-136716, une faille critique de son installeur déjà exploitée. Voici ce qu'il faut savoir. Le post Drupal : après Fail2Install, une nouvelle faille critique ...",
-      "published": "2026-11-27T07:52:44+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "c3928eeb127aae90090e2387f4d77c02",
-      "title": "XL Office - Une suite Office pour Atari XL",
-      "link": "https://korben.info/xl-office-atari-xl-xe.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "XL Office apporte un traitement de texte 80 colonnes, un tableur et un logiciel de présentation gratuits aux Atari XL et XE de 64 Ko. Essai dans l'émulateur atari800, export RTF vers le Mac, et la limite des accents p...",
-      "published": "2026-11-27T07:47:43+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/xl-office-atari-xl-xe/xl-office-atari-xl-xe-1.png"
-    },
-    {
-      "id": "0a6f3c178aecdeee90d93c8b33052f47",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of th...",
-      "published": "2026-11-27T06:04:20+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjviiPK0v6Kpjxjo_jDNE9vaZ8-JKiq6Oct4uU6qPDfTXq66QnxuV2iExRo2Rx2FyHhyphenhyphenDquMIoxmlfo5GwxfKoEXRG8Pj38FDOzEKitDdhXBNOGN7b6sddsMozMuhI44c-3mimoE4OxU-Xg7h8IzhDiyrXmP6qBO-wW6xmitkIEv_EkU-FJUJBTNtQ8uY/s1600/swiss.jpg"
-    },
-    {
-      "id": "2c58dff3b663255ae4653845dfe985c6",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to ...",
-      "published": "2026-11-27T05:48:20+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy4kFFGLYGbyvO7M_M1gKBjBUm5TF_eT6dIHtCmXKz_cGyC6orRw9XupBLbcQlJTQEEqjZ3q73Cv_Sn9ncPKxOJYU8Poi8Q54-bWKIro4Sp4JYi9hjUjYy71OR1LOV6B5nX8dHK0jYSRJ1p4O1pdMWomZGhCiTKE7MkvrC-gfeINrM-GOab64Bw_MzxA6Z/s1600/cacti.png"
-    },
-    {
-      "id": "e197281605052cbd4a2bb2b3f6c89808",
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-      "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and instal...",
-      "published": "2026-11-26T19:39:57+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlwb4cL2xbF38yynT-hp8rHaGntsYzuQwL4-68g3SxEW4Taw6_Kl4WFfL4CuNRNXGxO_KS9prZaqk0A6SA6fib3k8j9miTymP8PzABv9OA21eSDsRv1j9NEgbIEVMR7u1C7VmFyFxdBf0Zcj2sckIyHDkRSjm76oFMDd10drUHa1ctv6190vdYHhuVuRPk/s1600/thday.jpg"
-    },
-    {
-      "id": "ff5d0163f32b22baab340d1d2ffe0ad5",
-      "title": "Black Friday TerraMaster : jusqu’à 30 % de remise sur les NAS et boîtiers de stockage sur Amazon",
-      "link": "https://www.it-connect.fr/bon-plan-terramaster-black-friday-2026/",
-      "summary": "Black Friday TerraMaster : jusqu'au 30 novembre, NAS et boîtiers de stockage jusqu'à -30 % sur Amazon.fr. Le NAS F2-425 passe à 255,99 € au lieu de 319,99 €. Le post Black Friday TerraMaster : jusqu’à 30 % de remise s...",
-      "published": "2026-11-26T17:08:59+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "30a2f68c277b7402c9d00ef5f3713a54",
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-      "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity...",
-      "published": "2026-11-26T15:13:41+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgquhPuqGJrSE3xNpn5ZUELVAv-Y7qXqkHgpw7nbVqCay4gyraYO5NNE12rAGzuqk_zhreNwcyzjZf3vZZB5C4teohyuppUP-JlP41PQiLu-hGEFCsqMZO0T6MoaVk-uY818yaTaiJaX-d2O0h0RER22knXbUQc7qnwIcVbleLQrEspMQ8btNa4Q9mFrmue/s1600/gitcat.jpg"
-    },
-    {
-      "id": "6318b6c7f692400fd324f17f1ef33c23",
-      "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-      "link": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-      "summary": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need t...",
-      "published": "2026-11-26T10:57:55+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOYXUiExbrrmBGGBgTjOFcDJSrLYJuITQwZY-l1mOzzkes21-mR0My9ikeCM7cI6VDXuBIE9BZPnKazemiuZf7A4w_xeeMy_IUUlNVTKX3PmW-Xt7FA9UI8JoICZDPW4ZWSspztPv_Mo4Zf7G_fXEw_phMe4uc89O38ugIlQJJKmc6VD7QN3NzU0n0SQU/s1600/push-most.jpg"
     },
     {
       "id": "6266b2d3267799146507c4fd1d007b20",
       "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
       "summary": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
-      "published": "2026-11-24T00:00:00+00:00",
-      "source": "CERT-FR",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "27ac76913545abb92ad79dc6416b8efe",
-      "title": "Vulnérabilité dans Laravel (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
-      "summary": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
       "published": "2026-11-24T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
@@ -433,61 +463,31 @@
       "image": ""
     },
     {
-      "id": "3a07185776d11bcc577f0045a6dae26d",
-      "title": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
-      "summary": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+      "id": "5880fe1a8a31bec286f5125eb1f32212",
+      "title": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
+      "summary": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Elles permettent à un attaquant de provoquer un déni de service à distance.",
       "published": "2026-11-24T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
     },
     {
-      "id": "36370b889321e47c76ca4d8ac922c494",
-      "title": "Multiples vulnérabilités dans MongoDB (23 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1606/",
-      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une attei...",
-      "published": "2026-11-23T00:00:00+00:00",
+      "id": "7fbc951d851c79773209a936196fb04d",
+      "title": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
+      "summary": "Une vulnérabilité a été découverte dans les produits F5. Elle permet à un attaquant de provoquer un déni de service à distance.",
+      "published": "2026-11-24T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
     },
     {
-      "id": "29ed34cf483d1d56121831cf19dc03dc",
-      "title": "Vulnérabilité dans Microsoft Office (23 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604/",
-      "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "published": "2026-11-23T00:00:00+00:00",
-      "source": "CERT-FR",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "57df27fbd3f21425c2e5d4dd43766126",
-      "title": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "published": "2026-11-23T00:00:00+00:00",
-      "source": "CERT-FR",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "7df78a5f591b721ef0249ff1b95662bc",
-      "title": "Multiples vulnérabilités dans les produits Synology (23 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1607/",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et ...",
-      "published": "2026-11-23T00:00:00+00:00",
-      "source": "CERT-FR",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "e0fbbddf7f683349e78abd1e571ab2ff",
-      "title": "Vulnérabilité dans Mattermost Server (23 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1605/",
-      "summary": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-      "published": "2026-11-23T00:00:00+00:00",
+      "id": "05d84220a16ae26f3c8cb5a5da3538d0",
+      "title": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de...",
+      "published": "2026-11-24T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
