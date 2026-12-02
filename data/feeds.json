@@ -1,25 +1,325 @@
 {
-  "last_updated": "2026-12-01T14:07:13.196977+00:00",
+  "last_updated": "2026-12-02T14:51:40.240338+00:00",
   "count": 50,
   "articles": [
     {
-      "id": "a8a71673c09b276157b230051d3c14b5",
-      "title": "Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ?",
-      "link": "https://www.it-connect.fr/entra-id-fin-sms-questions-securite-sspr/",
-      "summary": "Microsoft retire le SMS et les questions de sécurité d'Entra ID en 2027, et une passkey ne suffit pas pour le SSPR. Voici comment préparer vos utilisateurs. Le post Fin du SMS et des questions secrètes dans Entra ID :...",
-      "published": "2026-12-01T13:40:02+00:00",
+      "id": "517f9a6c518a30681959c09a65bd14a6",
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnera...",
+      "published": "2026-12-02T13:30:23+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIy3g4zppZ3WIYfHDNKS02uZ2poooY4pYG7z4FRq3GuPJTgwJor7OaS7M25JocxJElM_tx3PXstNtdF_q9toRWkooSr8nGnAAEbPitu7IBvG138-LO6ZzrU_0G3Qv3oeO_p9vCN_FduAfHkWM7WEXt2sLdwbC3Owb-7GOKD46flamu6v7lyd4steeE2b7e/s1600/4SHELL.jpg"
+    },
+    {
+      "id": "36d4d0fb56cc0a41663b234b66dea831",
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+      "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+      "published": "2026-12-02T13:05:42+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "c286572f33e4a98eb298bd6c8690b6e1",
+      "title": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
+      "link": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
+      "summary": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le post USB2Shell (CVE-2026-98232) : une clé USB piégée suffit ...",
+      "published": "2026-12-02T12:26:47+00:00",
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
     },
     {
-      "id": "1ce988b501e9b305483d3584a515664a",
-      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
-      "published": "2026-12-01T13:08:08+00:00",
+      "id": "71428306bbc94ccc0447563d0ac827fe",
+      "title": "Test de l'Insta360 Toast, mini cadre photo E-Ink et cadeau de Noël impeccable",
+      "link": "https://korben.info/test-de-linsta360-toast-mini-cadre-photo-e-ink-et-cadeau-de-noel-impeccable.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "L'Insta360 Toast est un cadre photo de poche à écran E-Ink six couleurs de 3,7 pouces, pesant 43 g pour environ 5 mm d'épaisseur, avec jusqu'à 195 jours d'autonomie annoncés. Vendu 86 euros sur Amazon depuis l'ouvertu...",
+      "published": "2026-12-02T12:07:43+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/test-de-linsta360-toast-mini-cadre-photo-e-ink-et-cadeau-de-noel-impeccable/test-de-linsta360-toast-mini-cadre-photo-e-ink-et-cadeau-de-noel-impeccable-1.jpg"
+    },
+    {
+      "id": "b188dcfe952f6a51bcd9edb236749b1e",
+      "title": "HPE warns of hardcoded credentials in Networking COP platform",
+      "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+      "published": "2026-12-02T11:31:04+00:00",
       "source": "Bleeping Computer",
       "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "d9603825920d4ba67f267e716c0b5680",
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new t...",
+      "published": "2026-12-02T11:30:00+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1iusDuMvh9OPAizLdihsKTcccH2Y1CS59PSoXp33yRV1HclTVq3WCf4QYgYKId7K3lYTTuEY_EkTbcMjSaiy7tpOcx2jeZctwMQUKHUEQnO-lCW8aGJoVlDK7LE3Vn175Z3WbueHb5iUnXztuWE8F31337KBqA-w61SYkDVSglUz5tMoTtp2qvzvrUo4/s1600/sansorg.png"
+    },
+    {
+      "id": "4d3986dd1876d3f7353da17752b8fe75",
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+      "published": "2026-12-02T10:16:28+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "2096556582570de671ce6138c687ebe7",
+      "title": "Comix.to va-t-il survivre ? C'est à Cloudflare d'en décider",
+      "link": "https://korben.info/webtoon-comix-cloudflare-dmca.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "WEBTOON a obtenu une assignation DMCA qui donne à Cloudflare jusqu'au 14 décembre pour identifier les opérateurs de 138 sites de scans, Comix.to en tête et des sites francophones dedans. Ce qu'il peut vraiment obtenir...",
+      "published": "2026-12-02T09:32:00+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/webtoon-comix-cloudflare-dmca/webtoon-comix-cloudflare-dmca-1.png"
+    },
+    {
+      "id": "4fbf7d425aa49f2e05f4644ce4e3cfcf",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distri...",
+      "published": "2026-12-02T09:26:17+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgJl3rM_bHtJyzcomS0uisFxCWh3NUs1IekcNq9hxNJWXaWj7Ci2dneo8zYcXBxDolyEloNdHFrE2AvqPj4V0ipQBbiiw6y71CxuYh5hr8P-nr8-sN7uKQ3SyqQEh8NTbiJ2jCaKb4YmLy7Um9OBK_Xv3tnk6Q4beCab_MCT2zXh0nXEigMfg_67n8yeq3/s1600/android-debug.jpg"
+    },
+    {
+      "id": "b3a6ceb1863b57a78bacca560b585041",
+      "title": "Google upgrades Android security and scam protection features",
+      "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+      "published": "2026-12-02T08:54:02+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "efe91c991c7f390a3120ad9ac426c9bb",
+      "title": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
+      "link": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
+      "summary": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées,...",
+      "published": "2026-12-02T08:54:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "b5b35c4d6ac318f773567789fe99f4a8",
+      "title": "Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare",
+      "link": "https://www.it-connect.fr/sync-in-2-7-envoi-par-blocs/",
+      "summary": "Sync-in 2.7 découpe les gros fichiers en blocs pour passer sous la limite des reverse proxy et de Cloudflare, et corrige trois failles : voici l'essentiel. Le post Sync-in 2.7 : l’envoi par blocs règle le problème des...",
+      "published": "2026-12-02T08:23:20+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "df695a08ff70a3841c66d083cdab8de6",
+      "title": "Metrolist - YouTube Music sans pub même sur PC et iPhone",
+      "link": "https://korben.info/metrolist-client-libre-youtube-music.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Le client YouTube Music libre Metrolist quitte Android pour Windows, macOS, Linux et l'iPhone : sans pub, écran éteint et hors ligne, sans compte. Ce qui reste payant, le risque pour votre compte, et comment l'installer.",
+      "published": "2026-12-02T08:00:00+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/metrolist-client-libre-youtube-music/metrolist-client-libre-youtube-music-1.png"
+    },
+    {
+      "id": "afad6959d8771154e1653c9fb5690559",
+      "title": "WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés",
+      "link": "https://www.it-connect.fr/wapt-2-7-nouveautes-rbac-entra-id-proxycache/",
+      "summary": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés. Le post WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découv...",
+      "published": "2026-12-02T08:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "fb87e689b8e9d10a03f83bd654b033e1",
+      "title": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
+      "link": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
+      "summary": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu'il faut savoir. Le post NFS2ROOT (CVE-2026-99362) : cette faille du noyau...",
+      "published": "2026-12-02T06:38:39+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "f2ee4c686804ea7c537eec0329ac4a3e",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called Cyber...",
+      "published": "2026-12-02T06:22:12+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg"
+    },
+    {
+      "id": "cb8db31a513f5c274ae95f4868e50b56",
+      "title": "Advent of CVE - Le calendrier de l'Avent des hackers",
+      "link": "https://korben.info/advent-of-cve.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Du 1er au 24 décembre, Advent of CVE ouvre chaque jour une porte avec un défi de sécurité en deux parties tiré de CVE réelles, sans compte ni backend. Une seule porte est écrite pour l'instant, le reste arrive pendant...",
+      "published": "2026-12-02T06:00:00+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/advent-of-cve/advent-of-cve-1.png"
+    },
+    {
+      "id": "60b0c466804e7e88f3a9c6f96daf33e0",
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      "published": "2026-12-01T21:59:05+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "4505a4e996b2b93a8d0f562a2adb62d3",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+      "published": "2026-12-01T20:35:25+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "4e393157eba1557a181bb198d363ddf9",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "published": "2026-12-01T19:59:41+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "a61a98772f81c771a188d8e5d3227e15",
+      "title": "Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027",
+      "link": "https://www.it-connect.fr/kyber-galaxy-nvidia-spacex-data-center-orbite/",
+      "summary": "Nvidia a dévoilé Kyber Galaxy, un rack Vera Rubin NVL72 conçu avec SpaceX pour des data centers en orbite alimentés au solaire. Un projet fou. Le post Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72...",
+      "published": "2026-12-01T19:56:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "8fc2d1727cb3ddc772136b68fe550747",
+      "title": "Google fait marche arrière : votre historique ne servira plus forcément à entraîner son IA",
+      "link": "https://www.it-connect.fr/google-historique-recherche-entrainement-ia/",
+      "summary": "Google va permettre de garder l'historique des services de recherche tout en refusant que votre activité serve à entraîner son IA. Voici ce qu'il faut savoir. Le post Google fait marche arrière : votre historique ne s...",
+      "published": "2026-12-01T18:56:52+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "02b51b3a649b419dd7f6942d734b2404",
+      "title": "AppControl 2.0 : j’ai testé la nouvelle version du remplaçant du Gestionnaire des tâches de Windows",
+      "link": "https://www.it-connect.fr/appcontrol-2-0-test-nouveautes/",
+      "summary": "AppControl 2.0 est disponible : surveillance réseau gratuite, éditions Pro et Pro+, fonction Connect. Je vous présente les nouveautés dans cette vidéo. Le post AppControl 2.0 : j’ai testé la nouvelle version du rempla...",
+      "published": "2026-12-01T18:29:03+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "537729a71dbb1279d785d7ad6182f9f2",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "published": "2026-12-01T18:07:57+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "053e11dd93cb2686fbc26cd023005035",
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+      "published": "2026-12-01T17:50:15+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "78f9e8b0af9b57677b2ac3fd01363a90",
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operati...",
+      "published": "2026-12-01T16:50:26+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6dE-AjuGs-UdwHKDhcCN7o_SgBGCEy9ikVpRu5SrzuOGUgL4nYFRrPjG4bk1UBufl9i-q5Kev7GQxxPncBGZQyrfFY9t3rHc0DiwZdOV9sayWT9H2GMJd3hAQKpBntSCCODa1BnC4atW8G50quVj7VYiI98iwyzDVrj2KP5xDzlQZO2Y83_Pw-ByypaTd/s1600/whatsapp-ios-exploit.jpg"
+    },
+    {
+      "id": "b81d9e880c6da19d35017666e464e324",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-ye...",
+      "published": "2026-12-01T16:31:45+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayhBPUoGoNXbnUtL3rWKAyN3DzPoNzA3cPWdGNJjmUsvq5i6il1wlM93UM3NxcsKav5XwRx3ci1nPHRonAs8dN2q05dgclyd9TCL_DHrEmdEeAkPZiMmuI2JdpcH7DOhHwXkwe97yIHmeB0U7Q4Df7QZEiBpEEVDSYkU9if6N2GaTNabSXWLr3bLsMl8/s1600/uefi.png"
+    },
+    {
+      "id": "cc28b7fbc004b80910fdb79b73cc53bf",
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+      "published": "2026-12-01T16:10:33+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "04c77934206c5626c8d9bc59d166dae6",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one appr...",
+      "published": "2026-12-01T15:40:23+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg"
+    },
+    {
+      "id": "1cea7bc01ee56725ccbcba7adb7a5a6b",
+      "title": "Test de l'improbable coussin chauffant Mellow de chez Duux",
+      "link": "https://korben.info/test-de-limprobable-coussin-chauffant-mellow-de-chez-duux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Le coussin chauffant Mellow de Duux fonctionne sur une batterie de 10 000 mAh et chauffe grâce à un élément en graphène, avec trois niveaux et six à neuf heures d'autonomie. Il coûte environ 100 euros en 60 x 40 cm et...",
+      "published": "2026-12-01T15:32:52+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/test-de-limprobable-coussin-chauffant-mellow-de-chez-duux/test-de-limprobable-coussin-chauffant-mellow-de-chez-duux-1.jpg"
+    },
+    {
+      "id": "3d7e1a2ab971c3b5768c77f3a0c8362c",
+      "title": "Hetzner Inference API : des modèles d’IA open-weight hébergés en Europe, facturés au token",
+      "link": "https://www.it-connect.fr/hetzner-inference-api-ia-europe/",
+      "summary": "Hetzner lance son Inference API : des modèles open-weight comme GLM 5.3, hébergés en Europe, compatibles OpenAI et facturés au token. Voici l'essentiel. Le post Hetzner Inference API : des modèles d’IA open-weight héb...",
+      "published": "2026-12-01T15:18:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "4934eb169ddf35964c86929baaa5e556",
+      "title": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
+      "link": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/",
+      "summary": "Deux failles enchaînées dans Tor Browser permettaient à un site piégé de révéler votre adresse IP en un seul clic. Voici l'essentiel à retenir. Le post Tor Browser : deux failles enchaînées pouvaient révéler votre vér...",
+      "published": "2026-12-01T14:40:24+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
       "image": ""
     },
     {
@@ -33,26 +333,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg"
     },
     {
-      "id": "4e36826549ad6072a2d2c28116af5baa",
-      "title": "Google Authenticator : la version 5.2.2 plante sur iOS 27, Google a publié un correctif",
-      "link": "https://www.it-connect.fr/google-authenticator-ios-27-plantage-version-5-2-3/",
-      "summary": "Sur iOS 27, Google Authenticator 5.2.2 plante au lancement et bloque l'accès aux codes de double authentification. La version 5.2.3 corrige le bug. Le post Google Authenticator : la version 5.2.2 plante sur iOS 27, Go...",
-      "published": "2026-12-01T12:25:27+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "feaf442c96b7642d2deb3f80fadb3871",
-      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-      "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
-      "published": "2026-12-01T11:56:28+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "9b49492f06fbc1091bd0737ab1bf2f53",
       "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
       "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
@@ -61,16 +341,6 @@
       "source": "The Hacker News",
       "category": "cybersecurite",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxLKM9-RBAw7RYlUKnqoAlUaE02cVNjJabcPY42hCqjk52o4DPwc5mCqOgvyJUkFRCbU338fN0ZQBWxjI-gpALU2RhTsmcLzU2lsEA1ylkD-6chVr5glbX4tWzRq-uay6xPXNXv1_BTKxDQ7fHmOIBHFEWP75UW1AOKMyOeNGiGZ_My_U1D5zvfWSc4QU/s1600/anyrun-1.jpg"
-    },
-    {
-      "id": "a8a47e06aa5df76ce626687c58036f93",
-      "title": "CISA warns of hackers using AI tools to target federal agencies",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
-      "published": "2026-12-01T10:47:28+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
     },
     {
       "id": "ba93c11d1cb0b910392eb0d1474bdabe",
@@ -93,16 +363,6 @@
       "image": "https://korben.info/chine-export-robotique-actionneurs/chine-export-robotique-actionneurs-1.png"
     },
     {
-      "id": "44555b78be61e6131356940243dfd209",
-      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-      "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digit...",
-      "published": "2026-12-01T09:37:01+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg"
-    },
-    {
       "id": "a4653f54e16d523e4ce48f04cd9688b6",
       "title": "L'application Korben officielle débarque sur iPhone, iPad et Android",
       "link": "https://korben.info/application-korben-ios-android.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -123,26 +383,6 @@
       "image": "https://korben.info/portal-2-code-source-fuite/portal-2-code-source-fuite-1.avif"
     },
     {
-      "id": "f893d1add23f017561af6b92365fb0ce",
-      "title": "IA : le guide pour débuter avec les outils de codage agentique",
-      "link": "https://www.it-connect.fr/ia-llm-guide-debuter-avec-les-outils-de-codage-agentique/",
-      "summary": "Qu'est-ce qu'un outil de codage agentique ? Découvrez son fonctionnement, les différentes familles d'outils, leurs points communs et leurs différences. Le post IA : le guide pour débuter avec les outils de codage agen...",
-      "published": "2026-12-01T08:45:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "8dd56bf6b002cda24b51dc4332eb9e7e",
-      "title": "AWS Quick : Amazon s’attaque à Microsoft 365 et Google Workspace",
-      "link": "https://www.it-connect.fr/aws-quick-docs-sheets-slides-amazon/",
-      "summary": "AWS Quick (ex-Amazon Quick) lance Quick Docs, Sheets et Slides, où des agents IA éditent vos fichiers, face à Microsoft 365 et Google Workspace. Le post AWS Quick : Amazon s’attaque à Microsoft 365 et Google Workspace...",
-      "published": "2026-12-01T08:23:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
       "id": "d9aa4aa7b1e814f7a89edcc5c312b3fd",
       "title": "Weight2Shell - Mêmes poids, même hash, mais pas la même IA",
       "link": "https://korben.info/weight2shell-backdoor-poids-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -161,256 +401,6 @@
       "source": "Korben",
       "category": "outils",
       "image": "https://korben.info/wsa-next-android-15-windows-11/wsa-next-android-15-windows-11-1.png"
-    },
-    {
-      "id": "83d0161500a85f97bcb94dee7ddcc39f",
-      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-      "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed...",
-      "published": "2026-12-01T07:38:25+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7X-zrY0bLnE_ci7Lfsf8Y9jTiEE93Ag7nVkYbpvWde1bWD7sC1uiLP9iDlqvs1WjeCHVlYdsbgNYc3AqhoD08REuJU94_B07zzV3BsAQMkFIyRlx6bMS4bcGvW199raK_CA8nskN2NLypx_lSTM4TozMof6iwNxLk8eBNY6cUSSE0V49q4e1N2aappN0/s1600/usb.png"
-    },
-    {
-      "id": "a6e05b2e4a6142bcf9053a5dc2dbde94",
-      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-      "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-      "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use th...",
-      "published": "2026-12-01T07:00:00+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "a5260e01d0a984633209899759570509",
-      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-      "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled too...",
-      "published": "2026-12-01T06:26:48+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg"
-    },
-    {
-      "id": "2ba0141b10b02e3644b6491af7f87f05",
-      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It af...",
-      "published": "2026-12-01T06:20:22+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ8Gqcc-LJKQiuJzZ0y2tjBe9-S3iARnuDjopG63cfJniLMOvn0fBJiy9g4lkDvEhFXvTHHmrzIIM_jd6lfNV4Bo8pnD6o_TYPdrioKdsXxb1raPl36nwRbdWbliVmxsTjlCW-qF-hXcokJs0xv6BV2QdsgzXJ9Ep_jDVYPJ4mVn7Um1h48yu8kxz7qF0D/s1600/wp-rocket.png"
-    },
-    {
-      "id": "55915b3efce55d70eaaf8b2883253512",
-      "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
-      "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
-      "summary": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite Re...",
-      "published": "2026-12-01T05:57:43+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "f24ff1a3293b284e09f69e055d3ddf3a",
-      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-      "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-      "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping t...",
-      "published": "2026-12-01T05:27:31+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTgfdldlxH7e5aFSZvvGocVXjQEzr5bn0N67qCcuq6IIXhC7VvoleAWPVjXn65UdIH1WUx7Bo9O3LetzOXpLvUclAz1RX1gwbNCL1VOmse5FZ0COjn1Q9rgXmDx3sx3pbOzkkqjSaZTSZE1GpJrnno2ut50dGgVy21UaU-KzSL8vO6fDKvwgpzdiNq5jGt/s1600/google-ai.jpg"
-    },
-    {
-      "id": "cad4d955c412cf330e44d248b0027265",
-      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evide...",
-      "published": "2026-12-01T05:10:24+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s1600/cisa.png"
-    },
-    {
-      "id": "0309449e69c0002519375f5989354689",
-      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-      "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said ye...",
-      "published": "2026-12-01T02:29:47+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM_0wvLhQvwoXi6OAlaPQ2ZAQ8yab8KxfcdC_4ZDasZ0GZoQxhbxXF1UGDZihcvavgB7n6PwDMUSs89a3ILRaGmMFPI-RuG_gEqNIOKsWtQTNjdR7tF9Lc5lXyMxuG_HBzDb5cffN1DADnDpUQlget24nPeQhNrwDRzQl9z1QFnJX0QB1wIwUUT8pbyAs/s1600/Anthropic.png"
-    },
-    {
-      "id": "165ea8d8d2b6fd86b0450bdd9b6197ae",
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-      "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking s...",
-      "published": "2026-11-30T23:16:29+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "17f164bca39ece705267bdbdf54bd268",
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-      "published": "2026-11-30T21:26:26+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "a1f638c711c8f577438c978aba6308c9",
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-      "published": "2026-11-30T20:18:59+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "72177e9dc3a6db737b6afb3d8f1acc66",
-      "title": "Purgatorius : une application open source pour faire le ménage dans votre boîte Gmail",
-      "link": "https://www.it-connect.fr/purgatorius-nettoyer-gmail-open-source/",
-      "summary": "Purgatorius, une application open source gratuite, affiche votre boîte Gmail en carte interactive pour repérer et supprimer ce qui occupe le plus de place. Le post Purgatorius : une application open source pour faire ...",
-      "published": "2026-11-30T17:00:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "031a8410fd25fa82d9678ab8d544dcaa",
-      "title": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
-      "link": "https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/",
-      "summary": "Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir. Le post Roc 0.1.0 : après huit ans de développement, ce langage foncti...",
-      "published": "2026-11-30T16:27:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "0a2b903bfae80cfe11e74e8f8bd90edb",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "published": "2026-11-30T16:20:14+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "4f503446ebcf7bb4ca0b187b78f14b5e",
-      "title": "Win4Wine - Le menu Démarrer de XP revient sous Linux",
-      "link": "https://korben.info/debian-skin-windows-xp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Win4Wine fait tourner le vrai explorer.exe de Windows XP comme bureau d'une Debian 13 et habille aussi les applis Linux. Quelle ISO il faut, le repli ReactOS, et pourquoi on l'essaie dans une VM.",
-      "published": "2026-11-30T16:09:57+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/debian-skin-windows-xp/debian-skin-windows-xp-1.webp"
-    },
-    {
-      "id": "5b45f14f3a6322600ff83d3c861dbdc6",
-      "title": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
-      "link": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
-      "summary": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet...",
-      "published": "2026-11-30T15:38:19+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "327a7063586a1cd777f698270fb5bebf",
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations ne...",
-      "published": "2026-11-30T15:01:11+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "449657f8b64f7feba6af4ce7a0bb91e7",
-      "title": "SimCity 2000 en natif sur Mac Silicon, sans Rosetta",
-      "link": "https://korben.info/jeux-dos-gog-mac-dosbox.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "La version Mac de SimCity 2000 vendue par GOG embarque un DOSBox Intel de 2019 qui passe par Rosetta. Avec innoextract et DOSBox Staging, on lance plutôt l'installeur Windows du jeu en natif sur un Mac Apple Silicon. ...",
-      "published": "2026-11-30T13:11:13+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/jeux-dos-gog-mac-dosbox/jeux-dos-gog-mac-dosbox-1.jpg"
-    },
-    {
-      "id": "8b82a8c910e2a04dfaf084cc3b456864",
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-      "published": "2026-11-30T13:08:08+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "ae9dedafa8ef8cb02986daa0930b837d",
-      "title": "Thermal Master P3 Lite - la caméra thermique pour smartphone qui va à l'essentiel",
-      "link": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "La Thermal Master P3 Lite, lancée fin octobre, est une caméra thermique USB-C pour smartphone moins chère que la P3. Elle garde la résolution de 256 × 192 pixels et 25 images par seconde, mais troque la bague de mise ...",
-      "published": "2026-11-30T09:55:56+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel-1.jpg"
-    },
-    {
-      "id": "2d8e43645f03e0ee1704f5cc1133ff7a",
-      "title": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
-      "link": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
-      "summary": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent fa...",
-      "published": "2026-11-30T07:44:14+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "46597e1ce622f9984481dffc50685387",
-      "title": "Kapitsa - Le moteur LLM local super rapide pour Apple Silicon",
-      "link": "https://korben.info/kapitsa-inference-llm-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Kapitsa lance Claude Code, Codex ou opencode sur un modèle local de votre Mac et décode plus vite que les autres moteurs dans la plupart de ses propres mesures. Lancez-le en --private : par défaut, son serveur écoute ...",
-      "published": "2026-11-30T07:41:09+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/kapitsa-inference-llm-apple-silicon/kapitsa-inference-llm-apple-silicon-1.png"
-    },
-    {
-      "id": "cef8347a069b7d412066d811773c5c9b",
-      "title": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
-      "link": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
-      "summary": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti perme...",
-      "published": "2026-11-30T07:20:04+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "876e573d2c7472eb3300b345c7d22b37",
-      "title": "Bae - Pour vraiment piloter à distance le Monsieur Cuisine de Lidl",
-      "link": "https://korben.info/monsieur-cuisine-connect-bae-cuisine.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Bae, un fork open source de Toque, remplace l'appli du Monsieur Cuisine Connect de Lidl et en fait un serveur web : n'importe quel téléphone, iPhone compris, lance une recette que le robot enchaîne seul. Ce que ça fai...",
-      "published": "2026-11-30T07:11:58+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/monsieur-cuisine-connect-bae-cuisine/monsieur-cuisine-connect-bae-cuisine-1.webp"
-    },
-    {
-      "id": "dab8b621b760bbcf1a7121d2899c7073",
-      "title": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
-      "summary": "Objet : Recommandations de sécurisation des liaisons inter-sites, à destination des clients de ces offres. Annexe : Liens et références Depuis plusieurs années, l’Agence nationale de la sécurité des systèmes d'informa...",
-      "published": "2026-11-25T00:00:00+00:00",
-      "source": "CERT-FR",
-      "category": "cybersecurite",
-      "image": ""
     },
     {
       "id": "52ffcdcf60d027d20a139f835858afdb",
@@ -443,51 +433,51 @@
       "image": ""
     },
     {
-      "id": "6266b2d3267799146507c4fd1d007b20",
-      "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
-      "published": "2026-11-24T00:00:00+00:00",
+      "id": "601488515bf81bebc279f4952771a63b",
+      "title": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
+      "summary": "Une vulnérabilité a été découverte dans les produits Schneider Electric. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "published": "2026-11-25T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
     },
     {
-      "id": "81e6b9d27d217b6fbd95e6d67ee7c588",
-      "title": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un ...",
-      "published": "2026-11-24T00:00:00+00:00",
+      "id": "daa5b573a14325309987570ff1258e07",
+      "title": "Multiples vulnérabilités dans Symfony (25 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Symfony. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contourne...",
+      "published": "2026-11-25T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
     },
     {
-      "id": "5880fe1a8a31bec286f5125eb1f32212",
-      "title": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
-      "summary": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-      "published": "2026-11-24T00:00:00+00:00",
+      "id": "df8458dc599dc717abb45e5a83540a0f",
+      "title": "Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/",
+      "summary": "Une vulnérabilité a été découverte dans Palo Alto Networks PAN-OS. Elle permet à un attaquant de provoquer une élévation de privilèges. Palo Alto Networks indique que la vulnérabilité CVE-2026-43600 est activement exp...",
+      "published": "2026-11-25T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
     },
     {
-      "id": "7fbc951d851c79773209a936196fb04d",
-      "title": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
-      "summary": "Une vulnérabilité a été découverte dans les produits F5. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "published": "2026-11-24T00:00:00+00:00",
+      "id": "68c9a91136bfa370b35b467094cf5740",
+      "title": "Multiples vulnérabilités dans Tenable Enclave Security (25 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1615/",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et...",
+      "published": "2026-11-25T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
     },
     {
-      "id": "05d84220a16ae26f3c8cb5a5da3538d0",
-      "title": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de...",
-      "published": "2026-11-24T00:00:00+00:00",
+      "id": "deaf7d26fec7e90169b5a37d74750f44",
+      "title": "Vulnérabilité dans Laravel (25 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
+      "summary": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
+      "published": "2026-11-25T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
@@ -498,6 +488,16 @@
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1547/",
       "summary": "De multiples vulnérabilités ont été découvertes dans Mitel MiCollab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une att...",
       "published": "2026-11-17T00:00:00+00:00",
+      "source": "CERT-FR",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "8e5b42ebbb41d9a58bbe102cdd909ea9",
+      "title": "Incident de sécurité ciblant les contrôleurs à distance des installations de réfrigération (12 octobre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "summary": "Le CERT-FR a connaissance de nombreuses compromissions des controleurs à distance d'installation de réfrigération Danfoss série AK-SM, AK-SC ainsi que Copeland xweb et Dixell xweb. De manière générale l'exposition d'u...",
+      "published": "2026-10-12T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
