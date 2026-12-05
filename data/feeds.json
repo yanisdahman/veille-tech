@@ -1,7 +1,97 @@
 {
-  "last_updated": "2026-12-05T00:36:37.152820+00:00",
+  "last_updated": "2026-12-05T15:10:07.694998+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "809ff6d0d73a375b26a7a2a26b37651a",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "published": "2026-12-05T15:05:15+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "d50079fda8428579465761a863d9159b",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "summary": "[...]",
+      "published": "2026-12-05T14:10:19+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "18f70e68813c30b8f42cba1ac1a4e77f",
+      "title": "Chrome bloquera les autorités en P-256",
+      "link": "https://korben.info/chrome-certificats-p256.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Le 15 mars 2027, Chrome refusera les sites dont la chaîne de certificats passe par une autorité à clé ECDSA P-256. Qui est concerné, comment tester votre site en une commande ou avec p256.fr, et ce que valent l'alerte...",
+      "published": "2026-12-05T14:09:25+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/chrome-certificats-p256/chrome-certificats-p256-1.jpg"
+    },
+    {
+      "id": "d316b53bdc3a96f46075b0340ffb4962",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that da...",
+      "published": "2026-12-05T11:17:01+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg"
+    },
+    {
+      "id": "0f0dd34bd11ec6f09f8125215576e77b",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are ex...",
+      "published": "2026-12-05T11:16:48+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png"
+    },
+    {
+      "id": "e1679672df836bee3cd29d2caae7a222",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by ...",
+      "published": "2026-12-05T11:04:59+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg"
+    },
+    {
+      "id": "bb08f5c4d9978c8f22e74f0f321676ac",
+      "title": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
+      "link": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
+      "summary": "Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à savoir. Le post Explorateur de fichiers lent sous Windows 11 : M...",
+      "published": "2026-12-05T07:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "32abeccd9cd634310df9e51f9a3b8746",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital r...",
+      "published": "2026-12-05T05:55:22+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png"
+    },
+    {
+      "id": "4a597a9aac73c9040806508661623903",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exp...",
+      "published": "2026-12-05T05:51:09+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png"
+    },
     {
       "id": "8a35a55992e6c9c667341774f1ff8ff1",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
@@ -153,16 +243,6 @@
       "image": ""
     },
     {
-      "id": "d316b53bdc3a96f46075b0340ffb4962",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that da...",
-      "published": "2026-12-04T09:56:39+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg"
-    },
-    {
       "id": "30ece3884ccd0fca78e5da467595f01e",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
@@ -183,16 +263,6 @@
       "image": "https://korben.info/chiffrement-post-quantique-nsa-ia-ml-kem/chiffrement-post-quantique-nsa-ia-ml-kem-1.png"
     },
     {
-      "id": "60d12c0b8eeda64587a2f32fc80a893b",
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-      "published": "2026-12-04T08:38:40+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "9f511ea3616ac339410ea7bb7bc9c511",
       "title": "Wireshark 5 - Démasquer ce logiciel qui cause un peu trop sur votre réseau",
       "link": "https://korben.info/wireshark-5-capture-processus.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -203,16 +273,6 @@
       "image": "https://korben.info/wireshark-5-capture-processus/wireshark-5-capture-processus-1.png"
     },
     {
-      "id": "53aa1281cdff327553662aab3254103f",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-      "published": "2026-12-04T07:37:14+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "b887e04243b4a3282dedac9e3c65cbc2",
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
       "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
@@ -221,16 +281,6 @@
       "source": "The Hacker News",
       "category": "cybersecurite",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png"
-    },
-    {
-      "id": "1645a16603d0c3fe0bdc16c233926d74",
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive t...",
-      "published": "2026-12-04T07:08:57+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png"
     },
     {
       "id": "65251ca7f5317e778e863f51cdd9839d",
@@ -251,36 +301,6 @@
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
-    },
-    {
-      "id": "ec6f84244ac95317cc807d26a7bbeada",
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extensio...",
-      "published": "2026-12-04T04:19:14+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg"
-    },
-    {
-      "id": "3244b5bb7f5d6c7f216feae301ff1463",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-...",
-      "published": "2026-12-03T18:23:43+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1600/linux-hack.jpg"
-    },
-    {
-      "id": "a0b156d0c223b74c7add7dc1545d763a",
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about ...",
-      "published": "2026-12-03T17:45:35+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s1600/threatsday-dec.jpg"
     },
     {
       "id": "b86f9185325f193ecb64949def7edb4c",
@@ -373,31 +393,11 @@
       "image": "https://korben.info/vous-venez-de-cliquer-sur-un-lien-de-phishing/vous-venez-de-cliquer-sur-un-lien-de-phishing-1.webp"
     },
     {
-      "id": "adeba7682e74783fa3df9b33265b0bc8",
-      "title": "Spirited Drive - C'est le moment de ressortir votre CD de Need for Speed",
-      "link": "https://korben.info/need-for-speed-se-natif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Spirited Drive fait tourner The Need for Speed Special Edition de 1996 en natif sur Mac, Windows et Linux, en trois modes dont un Restomod avec météo, nuit et la piste lunaire jamais sortie sur PC. Il faut son propre ...",
-      "published": "2026-12-03T08:38:01+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/need-for-speed-se-natif/need-for-speed-se-natif-1.jpg"
-    },
-    {
       "id": "c8a25c4dd2cd14cb5c1300bccac02245",
       "title": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
       "link": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
       "summary": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir. Le post Chiffrement : alertée par des labos d’IA, la NSA demand...",
       "published": "2026-12-03T08:21:51+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "6514ba57a3cbc98d7dbc1078c4cea3ab",
-      "title": "Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée",
-      "link": "https://www.it-connect.fr/microsoft-store-fausses-applications-2fa-porte-derobee/",
-      "summary": "Velora Auth, Vespera Auth, 2FA Code Engine : ces applications 2FA du Microsoft Store cachaient une porte dérobée sous Windows. Voici ce qu'il faut savoir. Le post Microsoft Store : de fausses applications 2FA et IA ca...",
-      "published": "2026-12-03T05:32:00+00:00",
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
