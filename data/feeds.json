@@ -1,7 +1,57 @@
 {
-  "last_updated": "2026-12-06T15:10:56.005138+00:00",
+  "last_updated": "2026-12-06T23:53:13.050813+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "3e58bd1718633c9975757c65bee9018c",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "published": "2026-12-06T21:27:55+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "4018e16ab2713dff25ef67580c1cf2ce",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...",
+      "published": "2026-12-06T21:01:30+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "ba4cba999650519f0d10a6cc1e0f9828",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "published": "2026-12-06T18:36:49+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "595af54166fb4b20e535cc5be5083317",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to coun...",
+      "published": "2026-12-06T17:23:14+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "3aff44ac4ed95afea686e51f975d7882",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "published": "2026-12-06T15:13:25+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
     {
       "id": "78f17676b4e6faef249f2d5b73724f59",
       "title": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
@@ -173,26 +223,6 @@
       "image": ""
     },
     {
-      "id": "cee23c9df564ca1668912de90249ef27",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-      "published": "2026-12-04T19:18:19+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "9f346c40ba0d49f3b9c3b4242ca65111",
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. ...",
-      "published": "2026-12-04T18:09:49+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "ac906b9be65d4486beeaebd6743d1851",
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
       "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
@@ -213,16 +243,6 @@
       "image": ""
     },
     {
-      "id": "31a7f386047653e22bfb7cf911897c8b",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and t...",
-      "published": "2026-12-04T15:00:10+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "c211506125ee1cedf1312262007f0c62",
       "title": "Arke : l’alternative open source à l’Explorateur de Windows",
       "link": "https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/",
@@ -230,26 +250,6 @@
       "published": "2026-12-04T15:00:00+00:00",
       "source": "IT-Connect",
       "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "d29b527fbb40cf95f4206d851738b057",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-      "published": "2026-12-04T14:15:23+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "90949af529d525416ae862ddeab2e20e",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-      "published": "2026-12-04T13:05:24+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
       "image": ""
     },
     {
