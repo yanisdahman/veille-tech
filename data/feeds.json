@@ -1,7 +1,307 @@
 {
-  "last_updated": "2026-12-09T03:10:40.156636+00:00",
+  "last_updated": "2026-12-09T19:54:46.181812+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "4e79a0c39ddc4ef26ad81d9032428033",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Poi...",
+      "published": "2026-12-09T17:28:54+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg"
+    },
+    {
+      "id": "599c4cf725e70d437b504e1ecb74ad2a",
+      "title": "Explorateur de Windows : 3 alternatives open source à découvrir",
+      "link": "https://www.it-connect.fr/3-alternatives-explorateur-fichiers-windows/",
+      "summary": "Files, Arke ou rustyfiles ? Découvrez ces trois explorateurs de fichiers open source pour Windows et leurs fonctions phares, au-delà de leur vitesse. Le post Explorateur de Windows : 3 alternatives open source à décou...",
+      "published": "2026-12-09T17:05:35+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "a7332a124bef966e69afd1a2e81d2e43",
+      "title": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
+      "link": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
+      "summary": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post NemesIIS et iis2bleed : deux failles exposent les serveur...",
+      "published": "2026-12-09T16:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "c9b943a996c22d1a7d26f45287cc222f",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) un...",
+      "published": "2026-12-09T15:52:58+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "c6dac93ad88e8faf0ae20b3a4cede6b9",
+      "title": "Connecteur Microsoft 365 de Claude : Anthropic assouplit les règles le 9 décembre 2026",
+      "link": "https://www.it-connect.fr/claude-connecteur-microsoft-365-outils-ecriture/",
+      "summary": "Le 9 décembre 2026, Anthropic assouplit les outils d'écriture du connecteur Microsoft 365 de Claude (e-mails, agenda, Teams). Voici comment garder la main. Le post Connecteur Microsoft 365 de Claude : Anthropic assoup...",
+      "published": "2026-12-09T15:29:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "ea9cbfbc8e89d6689363ad7ddd138e0e",
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizati...",
+      "published": "2026-12-09T15:01:11+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "43a3ec0cd5714253a33dd873e50d6977",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships wit...",
+      "published": "2026-12-09T14:54:01+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJAhYLzBQVYDWFr8f2uJpzJcTiruzZ3BmpluViBYqkJESxSsMtOVTPiJURZ9YIMVctlztWFsd_RkoSJrmsnrkZHjuG4H7BBBKCfXyFSrC31fl_nqkNxhadRQK2Ss082peYqDiQ_7t4yDTOQhutZZ69gX7SwdCksTPjlPssqVIW4txMDEHChYDx8H-WLabN/s1600/ubuntu-bug.jpg"
+    },
+    {
+      "id": "a414803088a64db24353de50a555b87e",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at...",
+      "published": "2026-12-09T14:27:04+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG_xek8cCnr0nRLa3qwv5EKQmanyB_EOG4_RJjR_3pI_E41GcX2bvJT7pa-kXmVKoKzqqNFJMSJwFKQnOWGVjecff5PEM9B155SILVVCYoYClQSY9EIWrQCOogLExIIIUDKzo88jeFyQopzxdp_8y7WrcHqK2Kd9uOzojphhLZ4Mkqg5zO7SCaxuQ_nVN/s1600/rockwell.jpg"
+    },
+    {
+      "id": "fc9b3823c6ef46055b3aaad8d7bc4530",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability dis...",
+      "published": "2026-12-09T12:40:00+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEIDqDM_F-ixzp2nhqoBKHKpT8rg5ZQKWtKlPoswDRnKRHj-TX4RC8sWSjQwSSowonNJ6M_G8hqFAxLxjrA2tQXC8-SJjEM7whzfT5GJSYGganDy7yX_KB6rg4GA6ccn1YFq1G2V-06rebTE3_aZZ0ky64GzP0aTXsW7z44nzTFER5xNGfTEDlMS0eZ8Y/s1600/gvisor.jpg"
+    },
+    {
+      "id": "5b94473731e6f95dd31afdfd2c0502fc",
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+      "published": "2026-12-09T11:56:28+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "08c61d8c19ab3b79a9db85295a93734e",
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longe...",
+      "published": "2026-12-09T11:30:00+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQRxRqvETkLk5RdYeVQAySzpiv4gKKNQPGYgtTZ4A4Yg1QfksbeISaCIlIQjMLTNsUtVDGEqpcTbcX3C_rmD9eEIilp0n7wPgozlKKbODmOXVJsx-IgzXVSsnqXUymOLxogv1ZkxMiR-twTBoi-wURRIGsSZk3br1L5kkMRJS9plVmVyV6T1OXHBVfuUg/s1600/breach.png"
+    },
+    {
+      "id": "4a92b6dfbb2eb603d929b82e56a2438c",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748...",
+      "published": "2026-12-09T11:26:24+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s1600/nemesiis.jpg"
+    },
+    {
+      "id": "9f66ad6ba4f17597f15ecf9ea0362b06",
+      "title": "Carte live - Où poser vos relais Meshtastic et MeshCore",
+      "link": "https://korben.info/live-mesh-map-meshtastic-meshcore.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Carte live affiche en direct ce que captent vos passerelles Meshtastic et MeshCore, puis recale un modèle de relief sur ces mesures pour choisir où poser un relais. Libre, auto-hébergé avec Docker en 64 bits, et tout ...",
+      "published": "2026-12-09T11:21:09+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/live-mesh-map-meshtastic-meshcore/live-mesh-map-meshtastic-meshcore-1.jpg"
+    },
+    {
+      "id": "b0ee50b096b49c24d0345d8b6a0127cb",
+      "title": "FRITZ!Box 4690 - Le routeur qui donne des ailes à votre box #sponso",
+      "link": "https://korben.info/fritz-box-4690-test.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "J'ai branché le pack FRITZ! (FRITZ!Box 4690, deux répéteurs Repeater 2700 et deux prises Smart Energy 200) derrière ma box opérateur. Mesh, prises qui mesurent, filtre DNS, sauvegarde : voilà ce que j'ai vérifié en un...",
+      "published": "2026-12-09T11:12:08+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/fritz-box-4690-test/fritz-box-4690-test-1.png"
+    },
+    {
+      "id": "f9c9b59023130a7407e6621f7185dd82",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious Java...",
+      "published": "2026-12-09T11:07:42+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s1600/wp-admin.png"
+    },
+    {
+      "id": "b993853d8a23fb02160f0fd432653c99",
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+      "published": "2026-12-09T11:00:00+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "1c35d7a2623ce3eda68addfda480b3a9",
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+      "published": "2026-12-09T10:50:25+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "1dcd150200dec0715d115c5f6ed1cf33",
+      "title": "Microsoft fixes boot issues caused by recent Windows updates",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+      "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+      "published": "2026-12-09T09:44:22+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "fd4484428786074b5df83a6352b3520b",
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate appl...",
+      "published": "2026-12-09T09:00:37+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "743948e21f863c18c775d8d8e766ef20",
+      "title": "Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents…",
+      "link": "https://www.it-connect.fr/nano-banana-3-google-modele-image/",
+      "summary": "Nano Banana 3 est disponible dans Gemini : le modèle d'images de Google peut retoucher un seul objet, séparer une image en calques et exporter en SVG. Le post Google lance Nano Banana 3 pour éditer vos images IA : cal...",
+      "published": "2026-12-09T08:28:38+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "4fce46df7995d32d4786491799512f7d",
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+      "published": "2026-12-09T08:25:38+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "8d2703827a593f99662f9a6ef47a6ca4",
+      "title": "Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge",
+      "link": "https://www.it-connect.fr/thunderbird-162-boites-partagees-microsoft-365/",
+      "summary": "Thunderbird 162 ouvre l'accès aux boîtes aux lettres partagées Microsoft 365 via Graph et corrige 121 failles de sécurité. Voici l'essentiel à retenir. Le post Thunderbird 162 : les boîtes partagées Microsoft 365 via ...",
+      "published": "2026-12-09T08:07:35+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "eddf84584aeed444d6c208aa444cc1d5",
+      "title": "NFS III - Les courses-poursuites de 1998 sur PS3, Vita et PC récent",
+      "link": "https://korben.info/nfs3-hot-pursuit-recompile-natif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Need for Speed III: Hot Pursuit, version PC, tourne en natif sur PS3, PS Vita et Windows grâce à une recompilation en C. Il faut son CD, le Modern Patch 1.6.1 et une console déverrouillée, et le jeu en ligne ne passe ...",
+      "published": "2026-12-09T08:00:00+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/nfs3-hot-pursuit-recompile-natif/nfs3-hot-pursuit-recompile-natif-1.png"
+    },
+    {
+      "id": "eaa9134e2addd94bc535c93c15fda7d4",
+      "title": "BunkerWeb en production : protéger un serveur Nextcloud avec un WAF open source",
+      "link": "https://www.it-connect.fr/bunkerweb-proteger-serveur-nextcloud-waf-open-source/",
+      "summary": "Protégez Nextcloud avec le WAF open source BunkerWeb : template dédié, mode detect, faux positifs, mode block et bannissement automatique des IP suspectes. Le post BunkerWeb en production : protéger un serveur Nextclo...",
+      "published": "2026-12-09T08:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "9e81c47611fea6d660bde8aba6bd5116",
+      "title": "Le VPN gratuit de Firefox arrive sur iPhone",
+      "link": "https://korben.info/firefox-vpn-gratuit-ios.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Firefox déploie son VPN gratuit sur iPhone, sans compte et avec 5 Go par mois. Seul le trafic du navigateur est protégé, et à cause de WebKit, Firefox coupe la visio WebRTC et certaines passkeys tant qu'il est allumé.",
+      "published": "2026-12-09T07:12:00+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/firefox-vpn-gratuit-ios/firefox-vpn-gratuit-ios-1.png"
+    },
+    {
+      "id": "845d0d4b17bfb62cfdaa1ec0dad49eb9",
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrat...",
+      "published": "2026-12-09T07:04:21+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYc46F-e1WEqEtwKRM3OmA2dc31uYPlXOHG_Czmd7zOpVOyw-V2V6AQe0LfPtBEOoyJRH6purzNIsyWlH000HgPsp-aaNcf5NYonLC9WWEbdix_bmj3SLQBiYo8BViGkrPMQhIBV-88GH4Pv9v5qDXxjvQ64RetuDGyG682wJ37oRJZHpFkC0-itEDCg/s1600/iis2bleed.jpg"
+    },
+    {
+      "id": "62de44c540710f347442daecf90925e5",
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NE...",
+      "published": "2026-12-09T06:42:54+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5ezXkE3BtnQMgVOVj-DvfeH-3aZKDOuCbd9xz_IovEnIeyHNxeORRAErVL8qt2B-XBe_VBVzNSeCG5ykoYYreAO5x__ji_f3zyhEru6OQHgMdkl6ABTeGE4Icc5fB_tqGkqx33n2qfCCAQyCXHL5sKxVIuepNvw8OQHGO5TIFzIlpaNTc3BfyAA5iRk/s1600/NemesIIS.gif"
+    },
+    {
+      "id": "97bfc3d86f639d02f155895e4fa1a205",
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 ...",
+      "published": "2026-12-09T06:22:36+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDgnPA150XjOZ2TGVM99DQHShyphenhyphenYiH6qD-7ohzBQNUFNhjy-Sv6Amne9f6CYBcDpkXNTKBsYKKqWGK05E1Far6zsRkd2xT9UCaYxkUDPPMVgxyymnaXjuzp0mTPRtfHjZ65jq0laVkvxtqODsp0KvVsuvJTJecEO2oqlSbMUhepTo4GmcjMuT1GvhBUKhYG/s1600/ms-code.png"
+    },
+    {
+      "id": "cab644e6761076e5b9920e630dea39af",
+      "title": "Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026",
+      "link": "https://www.it-connect.fr/windows-10-kb5134642-mise-a-jour-esu/",
+      "summary": "KB5134642 pour Windows 10 : Secure Boot et impression corrigés, PowerShell durcit les sessions JEA. Voici l'essentiel de la mise à jour ESU de décembre 2026. Le post Windows 10 – KB5134642 : voici la mise à jour de sé...",
+      "published": "2026-12-09T06:13:08+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "f9344a38fd76a33da236d733a0ffb030",
+      "title": "Windows 11 KB5135566 : voici l’essentiel à savoir sur la mise à jour de décembre 2026",
+      "link": "https://www.it-connect.fr/windows-11-kb5135566-kb5135564-nouveautes-correctifs/",
+      "summary": "KB5135566 : nouvelle recherche, PowerShell durci pour JEA, builds à cinq chiffres... Voici l'essentiel de la mise à jour Windows 11 de décembre 2026. Le post Windows 11 KB5135566 : voici l’essentiel à savoir sur la mi...",
+      "published": "2026-12-09T05:58:10+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
     {
       "id": "b13bd65b5540b57f1ffc3d182fdfc4fb",
       "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
@@ -23,16 +323,6 @@
       "image": ""
     },
     {
-      "id": "9fb13c3a3ee638d76eba50dd1b174ad5",
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
-      "published": "2026-12-08T21:55:55+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "8fb21ecf5c5d695f58f2e32e17bd2d25",
       "title": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange",
       "link": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
@@ -40,66 +330,6 @@
       "published": "2026-12-08T21:23:11+00:00",
       "source": "IT-Connect",
       "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "395914c85a1cfdade2cd77107910ffc7",
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-      "published": "2026-12-08T20:55:48+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "7648f9f60c7bab2d9637606e195193a2",
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-      "published": "2026-12-08T19:55:16+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "9e1b761ad6ac6a37935489cdf0452e07",
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
-      "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-      "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers...",
-      "published": "2026-12-08T19:34:56+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "c058c3f6555809a6e12f722d9f88dd8b",
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-      "published": "2026-12-08T19:03:53+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "49276a941a07003997768e7f49ad81c4",
-      "title": "New macOS malware hides remote access behind virtual display",
-      "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-      "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-      "published": "2026-12-08T18:55:03+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "cb934303b8ab386607b66135620bd839",
-      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-      "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-      "published": "2026-12-08T18:41:02+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
       "image": ""
     },
     {
@@ -113,91 +343,11 @@
       "image": "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite-1.jpg"
     },
     {
-      "id": "8688276503a4370391a12e2697090783",
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-      "published": "2026-12-08T16:41:24+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "ef913254a0205dbd6a1507dde8e588ce",
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"...",
-      "published": "2026-12-08T16:41:03+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg"
-    },
-    {
-      "id": "b96fa0cabce7b7f792df6b75a7def72b",
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ...",
-      "published": "2026-12-08T13:31:48+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg"
-    },
-    {
-      "id": "18667ac163fcf4ae11eb0f73a60bd800",
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer ...",
-      "published": "2026-12-08T12:50:20+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg"
-    },
-    {
       "id": "440b604bb97aab0ba27a0ede245009af",
       "title": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
       "link": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/",
       "summary": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu'aux hyperviseurs. Le post NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater...",
       "published": "2026-12-08T12:26:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "6a7324ef5546a371277d49ee113896ca",
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting...",
-      "published": "2026-12-08T11:39:46+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png"
-    },
-    {
-      "id": "fd8e8fc6f008be95abeac8e721c701b1",
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. ...",
-      "published": "2026-12-08T11:20:18+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png"
-    },
-    {
-      "id": "2886f282e214da1a383ca502a5673dcd",
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 1...",
-      "published": "2026-12-08T10:49:13+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png"
-    },
-    {
-      "id": "06c0e3381adee99b4bd88155d9e10be5",
-      "title": "ibou : le moteur de recherche français et souverain ouvre à tous",
-      "link": "https://www.it-connect.fr/ibou-moteur-recherche-francais/",
-      "summary": "Soutenu par Xavier Niel, ibou, le moteur de recherche français, est ouvert à tous avec son propre index du Web. Assez complet pour se passer de Google ? Le post ibou : le moteur de recherche français et souverain ouvr...",
-      "published": "2026-12-08T09:39:00+00:00",
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
@@ -211,16 +361,6 @@
       "source": "Korben",
       "category": "outils",
       "image": "https://korben.info/2fauth/2fauth-1.png"
-    },
-    {
-      "id": "7b5aa8a73869a95c70361726e9242adb",
-      "title": "Black Friday prolongé chez GoDeal24 : dernière semaine pour Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€",
-      "link": "https://www.it-connect.fr/bon-plan-godeal24-licences-microsoft-logiciels-os/",
-      "summary": "GoDeal24 lance une nouvelle vente flash sur les licences Microsoft : Office 2021, Windows 11, Windows 10 LTSC, Windows Server 2025, et d'autres logiciels. Le post Black Friday prolongé chez GoDeal24 : dernière semaine...",
-      "published": "2026-12-08T09:19:38+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
     },
     {
       "id": "dc33538b7573a715cdf6a7587960531e",
@@ -243,26 +383,6 @@
       "image": "https://korben.info/raspberry-pi-5-suspend-to-ram/raspberry-pi-5-suspend-to-ram-1.png"
     },
     {
-      "id": "e614c6f4cfcce2ca72d2335616ab67ce",
-      "title": "G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware",
-      "link": "https://www.it-connect.fr/gskill-site-pirate-trident-z-lighting-control-porte-derobee/",
-      "summary": "Le site officiel de G.SKILL a distribué une version piégée de Trident Z Lighting Control, avec une porte dérobée pour Windows. Voici ce qu'il faut savoir. Le post G.SKILL piraté : le logiciel RGB de ses barrettes de R...",
-      "published": "2026-12-08T08:58:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "1dbaab4ea82c2470865e60710e5a7fd2",
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructu...",
-      "published": "2026-12-08T08:48:17+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg"
-    },
-    {
       "id": "fef68c085352efdc16bc0e0eabdce300",
       "title": "Zero Breach Toolkit - Traquez Pegasus sur PC et smartphone",
       "link": "https://korben.info/zero-breach-toolkit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -271,16 +391,6 @@
       "source": "Korben",
       "category": "outils",
       "image": "https://korben.info/zero-breach-toolkit/zero-breach-toolkit-1.png"
-    },
-    {
-      "id": "478aeb2b19eb377fa6892351b5652aba",
-      "title": "Firefox 162 : import des données d’Arc, anti-fingerprinting sur Android… Découvrez les nouveautés !",
-      "link": "https://www.it-connect.fr/firefox-162-import-arc-nouveautes/",
-      "summary": "Firefox 162 importe les Spaces et favoris d'Arc à deux semaines de sa fermeture, et renforce l'anti-fingerprinting sur Android. Voici l'essentiel à savoir. Le post Firefox 162 : import des données d’Arc, anti-fingerpr...",
-      "published": "2026-12-08T08:14:46+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
     },
     {
       "id": "9d4756e759e89222b46de8d7908266ad",
@@ -293,161 +403,51 @@
       "image": "https://korben.info/macursor-curseurs-mac/macursor-curseurs-mac-1.png"
     },
     {
-      "id": "7c8391d5faba209e5dbcc53ead40e42d",
-      "title": "Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger son Cloud",
-      "link": "https://www.it-connect.fr/tuto-installer-nextcloud-docker/",
-      "summary": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source. Le post Installer Nextcloud avec Docker : le guide pas à pa...",
-      "published": "2026-12-08T08:00:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "38faaecc3ef2a521d2400185735e8bb2",
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't kno...",
-      "published": "2026-12-08T07:44:42+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png"
-    },
-    {
-      "id": "e3835591d87c7e4495bbd47456a2fb1d",
-      "title": "TeamViewer - La mise à jour ou tchitchi !",
-      "link": "https://korben.info/teamviewer-faille-critique-cvss-10.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Une chaîne de failles notée 10 sur 10 permet d'exécuter du code sur les clients TeamViewer, sans identifiants ni clic. Les versions à installer selon votre client, ce qu'il faut faire si vous ne pouvez pas mettre à jo...",
-      "published": "2026-12-08T07:15:21+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/teamviewer-faille-critique-cvss-10/teamviewer-faille-critique-cvss-10-1.png"
-    },
-    {
-      "id": "4f3827b233145842c151b16ce8a54679",
-      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active ex...",
-      "published": "2026-12-08T06:10:57+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg"
-    },
-    {
-      "id": "d0f533242fe743d9714b689f93829cf0",
-      "title": "Microsoft Ignite 2026 : les agents IA débarquent sur les postes de travail Windows",
-      "link": "https://www.it-connect.fr/microsoft-ignite-2026-agents-ia-windows/",
-      "summary": "À Ignite 2026, Microsoft a détaillé comment isoler, identifier et surveiller les agents IA locaux sur Windows avec MXC, Agent 365, Intune et Defender. Le post Microsoft Ignite 2026 : les agents IA débarquent sur les p...",
-      "published": "2026-12-08T06:00:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "db8fa1758eaf7accffcc7f53153dae6c",
-      "title": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
-      "link": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/",
-      "summary": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg. Le post Telegram : un simple message vocal pouvait pirater votre appa...",
-      "published": "2026-12-08T05:20:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "a42c29e28e49bf627662639dcc8e03a4",
-      "title": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
-      "link": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/",
-      "summary": "La faille CVE-2026-145693 dans OWA d'Exchange Server SE est déjà exploitée et toujours sans correctif. Voici comment activer la mesure d'atténuation officielle. Le post Exchange Server : cette faille zero-day dans Out...",
-      "published": "2026-12-07T20:45:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "37fa720edbd4a83ddd0547ed61f51591",
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According t...",
-      "published": "2026-12-07T17:50:04+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png"
-    },
-    {
-      "id": "f1c90d1ee786a73bd887bc28704e1275",
-      "title": "z86 - Le Pentium Pro est de retour sur FPGA",
-      "link": "https://korben.info/pentium-pro-fpga-z86.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "nand2mario a écrit de zéro un x86 classe Pentium Pro qui démarre Windows NT 4 et fait tourner Quake sur FPGA. Ce qu'il vaut, et comment l'essayer.",
-      "published": "2026-12-07T13:21:56+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/pentium-pro-fpga-z86/pentium-pro-fpga-z86-1.png"
-    },
-    {
-      "id": "d48a72d140e4f62aecf133cc2d376195",
-      "title": "Faille Exchange exploitée dans OWA - La parade et son piège",
-      "link": "https://korben.info/exchange-zero-day-owa-mitigation.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Une faille XSS d'OWA, déjà exploitée, touche tous les Exchange SE et n'a pas de correctif. Microsoft ressort la parade de mai, via EEMS ou EOMT, mais l'outil EOMT peut sauter un serveur à jour sans le protéger. Exchan...",
-      "published": "2026-12-07T13:09:53+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/exchange-zero-day-owa-mitigation/exchange-zero-day-owa-mitigation-1.png"
-    },
-    {
-      "id": "8a3da8433c892b34df12773d811ba7e2",
-      "title": "Synaptics tente de tuer Vino, le pilote libre pour DisplayLink",
-      "link": "https://korben.info/vino-pilote-displaylink-rust-synaptics-brevets.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Menacé par Synaptics, Mike Lothian a remis son pilote DisplayLink libre Vino sur GitHub, sans les deux morceaux visés. Sans engagement écrit d'ici le 18 décembre, il demandera à l'office britannique des brevets un avi...",
-      "published": "2026-12-07T12:52:31+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/vino-pilote-displaylink-rust-synaptics-brevets/vino-pilote-displaylink-rust-synaptics-brevets-1.png"
-    },
-    {
-      "id": "80ab8b8bef6becb3f2b468889ba0246f",
-      "title": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
-      "summary": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-      "published": "2026-12-03T00:00:00+00:00",
+      "id": "a5e0938c67a6cae7b35c53916c5113ad",
+      "title": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT...",
+      "published": "2026-12-07T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
     },
     {
-      "id": "3ae11abfa9a076dffb51f97c3ea08473",
-      "title": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des donn...",
-      "published": "2026-12-03T00:00:00+00:00",
+      "id": "f99e3240c97bc91ad9049aec9c320798",
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+      "summary": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique ...",
+      "published": "2026-12-07T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
     },
     {
-      "id": "432743b0fc3480da97b925999580c16f",
-      "title": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Redmine. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injectio...",
-      "published": "2026-12-03T00:00:00+00:00",
+      "id": "9e4780aa3f98a07e79f34111c66d9070",
+      "title": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données e...",
+      "published": "2026-12-07T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
     },
     {
-      "id": "721ca1d399b436607221cb45d4f11916",
-      "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentia...",
-      "published": "2026-12-03T00:00:00+00:00",
+      "id": "ff4495c7030adcb947403575ea091972",
+      "title": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "published": "2026-12-07T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
     },
     {
-      "id": "354e35f682880c77a66274f4f2cfde4b",
-      "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-      "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiColla...",
-      "published": "2026-12-02T00:00:00+00:00",
+      "id": "cfec633d0b53871257f71310d7a66cf6",
+      "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+      "summary": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élév...",
+      "published": "2026-12-07T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
