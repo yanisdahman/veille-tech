@@ -1,7 +1,127 @@
 {
-  "last_updated": "2026-12-12T05:01:33.044956+00:00",
+  "last_updated": "2026-12-12T21:30:35.859945+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "2810d5defa613777988000347826c425",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "published": "2026-12-12T17:50:56+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "fbeb97aa994da85c9cfe8b91817c63c4",
+      "title": "Faille Ledger - Certains comptes Taproot doivent déménager",
+      "link": "https://korben.info/ledger-faille-signature-applis-crypto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Un biais dans les signatures de Ledger peut exposer des clés privées. Compte Taproot ayant envoyé avec l'appli Bitcoin avant la 2.6.0 : mise à jour puis transfert, ou transfert immédiat vers bc1q sur Nano S.",
+      "published": "2026-12-12T17:39:22+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/ledger-faille-signature-applis-crypto/ledger-faille-signature-applis-crypto-1.png"
+    },
+    {
+      "id": "ef17d24df424002f2df1f26bb392286d",
+      "title": "Reticulating Splines - Rejouer à SimCity 2000 sans le jeu",
+      "link": "https://korben.info/reticulating-splines-simcity-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Ce remake gratuit de SimCity 2000, tiré d'OpenSC2K, livre ses propres graphismes et sons. Votre vieille copie du jeu devient facultative.",
+      "published": "2026-12-12T17:13:57+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/reticulating-splines-simcity-2000/reticulating-splines-simcity-2000-1.jpg"
+    },
+    {
+      "id": "91382e24e61c9be2feeda98cbaacd98c",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-d...",
+      "published": "2026-12-12T15:16:54+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "3ef022ed410e8c50dc3e4dd64d689d49",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why ...",
+      "published": "2026-12-12T14:10:19+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "26c3c081d9c1b4833e1c577243b8e21d",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledg...",
+      "published": "2026-12-12T11:48:35+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png"
+    },
+    {
+      "id": "029faedbd1c7f731aac0671be04c14ae",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Te...",
+      "published": "2026-12-12T10:53:27+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg"
+    },
+    {
+      "id": "13ea3e67517759689151844d5f10c51d",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one serv...",
+      "published": "2026-12-12T10:10:06+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg"
+    },
+    {
+      "id": "1f8163139e05b3cfe8911c0fc58acdf5",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microso...",
+      "published": "2026-12-12T09:44:28+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg"
+    },
+    {
+      "id": "402ed47ed238abbffdbf503fa4e70463",
+      "title": "Neuromancer - Le roman culte des hackers enfin adapté en série",
+      "link": "https://korben.info/neuromancer-serie-apple-tv.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Nouveau teaser pour Neuromancer, l'adaptation en série du roman culte de William Gibson : dix épisodes sur Apple TV à partir du 22 janvier 2027.",
+      "published": "2026-12-12T09:30:24+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/neuromancer-serie-apple-tv/neuromancer-serie-apple-tv-1.jpg"
+    },
+    {
+      "id": "228d704290b522dc64bf8decab1467b2",
+      "title": "Olo - Le bureau BeOS revient sous Linux, en Rust",
+      "link": "https://korben.info/olo-bureau-linux-beos-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Olo reprend les onglets jaunes, la Deskbar et le Tracker de BeOS dans un bureau Wayland en Rust pour Fedora, avec des outils pour piloter vos agents de code.",
+      "published": "2026-12-12T08:31:50+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/olo-bureau-linux-beos-rust/olo-bureau-linux-beos-rust-1.png"
+    },
+    {
+      "id": "bc89e40bc6c70c0d17a28005b6bb93a4",
+      "title": "Fuite Ryanair - Méfiez-vous des faux mails de réservation",
+      "link": "https://korben.info/ryanair-fuite-donnees-apexx.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Environ 500 000 passagers Ryanair ont vu fuiter nom, coordonnées et référence de réservation chez APEXX, son prestataire de paiement. Ce que Ryanair a bloqué et comment éviter le phishing qui va suivre.",
+      "published": "2026-12-12T08:12:42+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/ryanair-fuite-donnees-apexx/ryanair-fuite-donnees-apexx-1.jpg"
+    },
     {
       "id": "d772e887d9ac119980ef18692218f72a",
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -163,16 +283,6 @@
       "image": "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans/hdcp-2-cles-privees-firmwares-ecrans-1.jpg"
     },
     {
-      "id": "c71d194398cea275385f481530f7fd68",
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-      "published": "2026-12-11T10:58:58+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "80482b1f49850505fd9baf0eb9d93969",
       "title": "Zorin OS 18.2 : Wine 11, polices compatibles Office, noyau Linux 7… Découvrez les nouveautés !",
       "link": "https://www.it-connect.fr/zorin-os-18-2-nouveautes/",
@@ -191,16 +301,6 @@
       "source": "Korben",
       "category": "outils",
       "image": "https://korben.info/openllm-france-luciole-llm/openllm-france-luciole-llm-1.png"
-    },
-    {
-      "id": "a120ded30c8e0b2ff679e3276f52ee8f",
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-      "published": "2026-12-11T09:34:17+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
     },
     {
       "id": "1a08c96ab8fb980b5bae7bf8202465b4",
@@ -243,16 +343,6 @@
       "image": ""
     },
     {
-      "id": "15ba4933cd0f04b1bdbeb5e10da9f69a",
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-      "published": "2026-12-11T08:23:15+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "d92767bd8d171af47240cb91759610e9",
       "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
       "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
@@ -273,16 +363,6 @@
       "image": "https://korben.info/sankaigo-downhill-ski-navigateur/sankaigo-downhill-ski-navigateur-1.png"
     },
     {
-      "id": "713135e20064609fd4a9a62a50b5834a",
-      "title": "HC - Vos vieilles piles HyperCard à nouveau fonctionnelles",
-      "link": "https://korben.info/hc-hypercard-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "HC, une app Mac gratuite sous licence MIT, rouvre les piles HyperCard de 1987 à 1998, et une bonne partie repartent sans retoucher leurs scripts HyperTalk. Les XCMD doivent avoir été refaits et les sons des ressources...",
-      "published": "2026-12-11T08:00:00+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/hc-hypercard-mac/hc-hypercard-mac-1.png"
-    },
-    {
       "id": "ea53d965509bc831242df4b25c20fac3",
       "title": "Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié",
       "link": "https://www.it-connect.fr/piratage-fbi-shinyhunters-100000-victimes/",
@@ -293,26 +373,6 @@
       "image": ""
     },
     {
-      "id": "f33b52023ea27ca78c914048cc233b75",
-      "title": "Earth 64 - Votre quartier en niveau Mario 64, gore compris",
-      "link": "https://korben.info/earth-64-lieux-reels-mario-64.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Earth 64 transforme un coin de carte en niveau Super Mario 64 jouable. Mais depuis le 9 décembre, armes, passants tuables et un temple sur l'île d'Epstein s'invitent.",
-      "published": "2026-12-11T07:39:53+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/earth-64-lieux-reels-mario-64/earth-64-lieux-reels-mario-64-1.jpg"
-    },
-    {
-      "id": "bd97fa3e9a842bf5b19375a6afb8d5f6",
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yes...",
-      "published": "2026-12-11T07:19:57+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dhElWlsI8S-oV7PwEsybVU0COLdQ0gVBDy8oyWXQXtCBpGhybSqIg6RAOv5GgPz7ReCaUceyYkFrZFT5jiVvLN53nRiMmCBrVT2c0HgCB6XXdsXC5kAAE4wvB6Dn7zpEFoRbTs_A1OC-DDo-SezT3oKy9L0cG2UZxMYtXcZ8ncQQykc5mtOnXe5Qurc/s1600/iphone-spyware.jpg"
-    },
-    {
       "id": "4d9e4b9cbf6fad18626f93b83113cc51",
       "title": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
       "link": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/",
@@ -321,36 +381,6 @@
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
-    },
-    {
-      "id": "1fcba64a61a557a361bb0f189645f6eb",
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving produ...",
-      "published": "2026-12-11T07:06:30+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png"
-    },
-    {
-      "id": "af06fd278e5c2d197140d9d6360d7674",
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company call...",
-      "published": "2026-12-11T06:35:13+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg"
-    },
-    {
-      "id": "864ef122a1a861e95f88d5b30b7c59f1",
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1...",
-      "published": "2026-12-11T05:03:54+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg"
     },
     {
       "id": "cfded3c673326bf0742d5b89eff5d1f8",
@@ -371,36 +401,6 @@
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
-    },
-    {
-      "id": "25962bdcfd348c2994f42076abe8d326",
-      "title": "Korben News Tab - Ne ratez plus jamais un seul de mes articles",
-      "link": "https://korben.info/extension-firefox-actualites-korben-nouvel-onglet.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Korben News Tab remplace le nouvel onglet de Chrome et Firefox par mes derniers articles. La version 1.5 parle 8 langues, soigne la lisibilité et ne piste rien.",
-      "published": "2026-12-10T13:28:19+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/extension-firefox-actualites-korben-nouvel-onglet/extension-firefox-actualites-korben-nouvel-onglet-1.jpg"
-    },
-    {
-      "id": "57fc476f43a1c3bab4d3e9e919fd7c57",
-      "title": "Le foot pirate prive les Belges du DNS 1.1.1.1",
-      "link": "https://korben.info/cloudflare-1111-belgique.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Le 2 janvier, Cloudflare coupe 1.1.1.1 en Belgique plutôt que de filtrer le foot pirate pour DAZN. Voici comment savoir si vous êtes touché et quoi faire avant.",
-      "published": "2026-12-10T13:02:54+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/cloudflare-1111-belgique/cloudflare-1111-belgique-1.png"
-    },
-    {
-      "id": "903c3db984141b881ff8735d27a1b311",
-      "title": "Trojan Simulator - Pour revivre les heures de gloire de SubSeven, BackOrifice et NetBus",
-      "link": "https://korben.info/trojan-simulator-subseven-netbus-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Trojan Simulator reconstitue SubSeven 2.2 et NetBus 1.70 sur un bureau Windows XP simulé dans le navigateur : on fabrique le serveur, on le lance côté victime, puis on s'y connecte côté pirate, sans que les vrais prog...",
-      "published": "2026-12-10T09:51:50+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/trojan-simulator-subseven-netbus-navigateur/trojan-simulator-subseven-netbus-navigateur-1.jpg"
     },
     {
       "id": "89c33310b8b5cd47774261b648ac1791",
