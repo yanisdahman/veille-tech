@@ -1,7 +1,157 @@
 {
-  "last_updated": "2026-12-16T16:39:37.686353+00:00",
+  "last_updated": "2026-12-16T23:44:04.560557+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "c4881e5011e07a2d7e3bf83b5dd589da",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "published": "2026-12-16T22:32:21+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "881a4ab44bd2b3fcf6bc5613f6e6473f",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "published": "2026-12-16T21:37:40+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "4778ce516ddc7f9c199d413eb126e488",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "published": "2026-12-16T20:46:03+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "8515a99d3759f166512c6bd2d39de3f1",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "published": "2026-12-16T20:42:34+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "12a18e46da8426287be0c953c5acdefc",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host u...",
+      "published": "2026-12-16T19:26:51+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg"
+    },
+    {
+      "id": "96f9faac73d6793a96e32e9e3b79a922",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devi...",
+      "published": "2026-12-16T19:04:36+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "b7cd9ba1914b9a3927b178f61a2f1e40",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login ...",
+      "published": "2026-12-16T18:49:03+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg"
+    },
+    {
+      "id": "5b38e5ff9f866e4a0e9332e39583a5b7",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "published": "2026-12-16T18:15:05+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "030bd7acb1a3585f3564defa4310423b",
+      "title": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
+      "link": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/",
+      "summary": "Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF. Le post Portable Markdown : ce nouveau format open source veut concurrencer le PDF...",
+      "published": "2026-12-16T17:49:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "d8e79a7c1ce65c71619fa7cfa204cf0b",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled a...",
+      "published": "2026-12-16T17:00:55+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg"
+    },
+    {
+      "id": "622a080047594eccb374cfdcabbd1c21",
+      "title": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
+      "link": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
+      "summary": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait. Le post VirtualBox : le développement presque à l’arrêt, Oracle a-t-...",
+      "published": "2026-12-16T16:57:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "aff98f133d5ab7ec8b219cb09dc7e3a0",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclos...",
+      "published": "2026-12-16T16:56:17+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg"
+    },
+    {
+      "id": "390190e31196691d4e8e5b8bcd8770bb",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CH...",
+      "published": "2026-12-16T16:46:07+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "623f0469347075aef806a034832c1bbf",
+      "title": "Apple reporte les fonctions de sa Watch qui écoutent aussi les voisins",
+      "link": "https://korben.info/apple-reporte-les-fonctions-de-sa-watch-qui-ecoutent-aussi-les-voisins.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Apple repousse la sortie publique de Siri Recap et Live Rewind, deux fonctions de l'Apple Watch qui transcrivent en texte les conversations entendues, attendues le 14 décembre avec watchOS 27.3. Un journaliste de 404 ...",
+      "published": "2026-12-16T16:36:56+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/apple-reporte-les-fonctions-de-sa-watch-qui-ecoutent-aussi-les-voisins/apple-reporte-les-fonctions-de-sa-watch-qui-ecoutent-aussi-les-voisins-1.webp"
+    },
+    {
+      "id": "5547426310d3ee2b0f2b7bd9b4ba816a",
+      "title": "llama.cpp - Deux options pour faire tenir plus de contexte",
+      "link": "https://korben.info/llama-cpp-contexte-double-gpu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Deux options suffisent pour compresser le cache de llama.cpp et faire tenir presque deux fois plus de contexte dans la même mémoire, sur la carte graphique de XDA comme sur notre Mac M1 d'essai. La génération ralentit...",
+      "published": "2026-12-16T16:27:52+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/llama-cpp-contexte-double-gpu/llama-cpp-contexte-double-gpu-1.png"
+    },
     {
       "id": "b21f071a9a8d778436fca4e147c0d992",
       "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
@@ -126,7 +276,7 @@
       "id": "acbf7edb303b7fe30207a6c3ef7a5538",
       "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
       "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Re...",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of...",
       "published": "2026-12-16T12:54:08+00:00",
       "source": "The Hacker News",
       "category": "cybersecurite",
@@ -193,16 +343,6 @@
       "image": "https://korben.info/vmware-faille-ransomware-cisa/vmware-faille-ransomware-cisa-1.png"
     },
     {
-      "id": "f13960a022f02485e4c91676523f29cc",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-      "published": "2026-12-16T10:54:04+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "ef5061580789c36253a1bc5a089c081c",
       "title": "Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max",
       "link": "https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/",
@@ -221,56 +361,6 @@
       "source": "The Hacker News",
       "category": "cybersecurite",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg"
-    },
-    {
-      "id": "162f2c112dff25814e9d46357ba624e2",
-      "title": "J'ai testé le TP-Link Archer 8 Ultra - Le Wi-Fi 8 à 700 €",
-      "link": "https://korben.info/test-tp-link-archer-8-ultra-bn800-routeur-wifi-8.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "J'ai branché le TP-Link Archer 8 Ultra (BN800), l'un des premiers routeurs Wi-Fi 8, vendu 700 €, derrière une fibre 8 Gbit/s. Débits 10G, latence en 6 GHz, sécurité, pièges de configuration et perles de traduction.",
-      "published": "2026-12-16T10:04:57+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/test-tp-link-archer-8-ultra-bn800-routeur-wifi-8/test-tp-link-archer-8-ultra-bn800-routeur-wifi-8-1.jpg"
-    },
-    {
-      "id": "5dfbc93e6f0eaae2491f443f99e495ba",
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-      "published": "2026-12-16T09:34:00+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "bcda6a68ba4d5b7ad93c17748e43cf72",
-      "title": "Firefox propose enfin son propre script d'install pour Linux",
-      "link": "https://korben.info/firefox-script-installation-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Le script signé de Mozilla installe Firefox sur Linux en une commande. Sur Ubuntu 24.04, le paquet de transition qui pose le Snap l'a fait échouer pendant l'essai : voici la parade.",
-      "published": "2026-12-16T09:28:56+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/firefox-script-installation-linux/firefox-script-installation-linux-1.jpg"
-    },
-    {
-      "id": "9508ea2363b5f58a439cd01fea94e2a6",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-      "published": "2026-12-16T08:29:14+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "960197eb63e72b49091655445b274317",
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-      "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-      "published": "2026-12-16T07:19:18+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
     },
     {
       "id": "2f7a862604c650f611aea62c84438c93",
@@ -303,101 +393,11 @@
       "image": ""
     },
     {
-      "id": "9fdf0b49afbd529a39eecef07831ef6a",
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its mon...",
-      "published": "2026-12-16T06:26:32+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1600/oracle24shell.jpg"
-    },
-    {
       "id": "051c197ad5d2ab1932651d5aaff4f905",
       "title": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
       "link": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
       "summary": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir. Le post ONLYOFFICE Workspace : la faille CVE-2026-142119 es...",
       "published": "2026-12-16T05:53:40+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "fd9215367de7d4eb15bfd0c97161c6f0",
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, cit...",
-      "published": "2026-12-16T05:46:48+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_PpaL8ri1rTJcCPT-Hk2MCkiZI41bHlLtf4gerRf6g2cJ00lMKIfP9LSVZm3kPwfHcSo26NWls4TXYuSQ1miEzKZRvqtTLy5mJN-9d8d_5qCntoON9euv-gJXk5ylQ3ZDz725NDv434f0qKXgxAcRPh0W3Gb__7KCsE5eCAEYIcNzdlcDbdi6LBbsclWx/s1600/vmaware-onlyoffice.jpg"
-    },
-    {
-      "id": "c66000af7fa6a194a2ba506e12dff311",
-      "title": "Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner",
-      "link": "https://www.it-connect.fr/alimentation-pc-watts-dimensionner/",
-      "summary": "Pics transitoires, norme ATX 3.1, rendement 80 PLUS, protections : pourquoi le nombre de watts ne suffit pas pour choisir l'alimentation de votre PC. Le post Alimentation d’un PC : pourquoi le nombre de watts ne suffi...",
-      "published": "2026-12-16T05:00:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "8d869379bbf0b667492fc46a17742dc9",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-      "published": "2026-12-15T20:53:52+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "f28e2d82cf4985b85d2e1ca23aa5e505",
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-      "published": "2026-12-15T20:00:03+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "d6b9fd5629179d2b6409cddab841e6fd",
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"pla...",
-      "published": "2026-12-15T16:22:43+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbHvEFIj2ZdbM1hjNCqqefREg3Gp6CbdobbbFPmFBq1ba3uS2wagC5DZGwgO5AdYJqX2T93A-O72mXr0tR8GlhJgbXcUjHUIFghio_2FNnWCyAFiaNQbWvb-Z9XNY0YaLEYv_ctGExQjncFvJ0sMOLQ6rq5hkFD13zHFxoZ3-n91FB98y35tpeaC3Asu8V/s1600/bex.jpg"
-    },
-    {
-      "id": "1dabd040ae3db31d8e5310a436815605",
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-      "published": "2026-12-15T16:18:25+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "b564f5d995d32c385bd528ffa507c9c4",
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 10...",
-      "published": "2026-12-15T16:10:25+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1600/bitcoin-taproot.jpg"
-    },
-    {
-      "id": "867ccd9eecd191ec4c56cbbb21b725ba",
-      "title": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
-      "link": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
-      "summary": "Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites. Le post Synology DP340 : comment sauvegarder Proxmox VE avec ...",
-      "published": "2026-12-15T16:00:00+00:00",
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
