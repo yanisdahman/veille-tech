@@ -1,7 +1,187 @@
 {
-  "last_updated": "2026-12-17T04:33:59.913862+00:00",
+  "last_updated": "2026-12-17T12:18:46.984427+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "38ded192317339d670e2e1dff2ad609d",
+      "title": "Drupal - Si votre JSON:API n'est pas à jour, il faut patcher",
+      "link": "https://korben.info/drupal-jsonapi-faille-exploitee.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Sur les versions non corrigées, une faille de JSON:API déjà exploitée laisse un visiteur anonyme lire des données non publiques. Voici quoi faire selon votre branche Drupal.",
+      "published": "2026-12-17T11:58:11+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/drupal-jsonapi-faille-exploitee/drupal-jsonapi-faille-exploitee-1.webp"
+    },
+    {
+      "id": "46c289445ad99d0197815b6565cb1c11",
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "published": "2026-12-17T11:19:46+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "c156103ad60c54beeb5011c6e7970509",
+      "title": "GPT-6.3 Astra devine votre code de téléphone sans voir l'écran",
+      "link": "https://korben.info/gpt-6-3-astra-devine-votre-code-de-telephone-sans-voir-lecran.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "GPT-6.3 Astra d'OpenAI aurait deviné le code à quatre chiffres d'un téléphone dans quatre vidéos sur cinq, sans voir l'écran, selon le labo Intelligence. Le bon code était classé 1er, 3e, 4e et 8e, contre un seul succ...",
+      "published": "2026-12-17T11:18:39+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/gpt-6-3-astra-devine-votre-code-de-telephone-sans-voir-lecran/gpt-6-3-astra-devine-votre-code-de-telephone-sans-voir-lecran-1.webp"
+    },
+    {
+      "id": "2aa7b8d5100dc846584a601b064e88d6",
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+      "published": "2026-12-17T10:00:00+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "53bbe7895aeb260ecfa7a03f91a30b02",
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, betwee...",
+      "published": "2026-12-17T08:47:35+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg"
+    },
+    {
+      "id": "8e320fa91ce9772955c180dd3cb9fc3a",
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances f...",
+      "published": "2026-12-17T08:36:28+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg"
+    },
+    {
+      "id": "fa495c0443ceeac7fc8f0b7fde88eaca",
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Ara...",
+      "published": "2026-12-17T08:30:11+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg"
+    },
+    {
+      "id": "c4cd87e27687a0ab4e37f4f17c35c8ed",
+      "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
+      "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+      "summary": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector : auditer la sécurité des skills de vos agents I...",
+      "published": "2026-12-17T08:15:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "0fe71c4fc2264223bf563b564f2ad958",
+      "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
+      "link": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
+      "summary": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger. Le post Oracle24Shell : cette faille vieille de 24 ans perm...",
+      "published": "2026-12-17T08:10:28+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "b51edaaa5b08a8357ba85582d583e4b9",
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases...",
+      "published": "2026-12-17T08:01:26+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg"
+    },
+    {
+      "id": "8c6fac6e87d674f939147da7eca1f39b",
+      "title": "Le cyberdeck Polly Pocket",
+      "link": "https://korben.info/cyberdeck-polly-pocket.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Chaos Theory a glissé un Raspberry Pi 4, un clavier mécanique et une trackball dans un sac Polly Pocket. Fichiers et tutoriel sont gratuits, mais il faudra imprimante 3D, fer à souder et patience.",
+      "published": "2026-12-17T07:33:25+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/cyberdeck-polly-pocket/cyberdeck-polly-pocket-1.jpg"
+    },
+    {
+      "id": "c96d028ad183352680996a7e2d089ca6",
+      "title": "Windows 11 - La connexion VPN arrive dans la recherche",
+      "link": "https://korben.info/windows-11-vpn-recherche.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Microsoft teste dans le canal Insider Experimental une action qui connecte un VPN depuis la recherche de Windows 11. Reste à savoir quels VPN elle reconnaîtra.",
+      "published": "2026-12-17T07:25:28+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/windows-11-vpn-recherche/windows-11-vpn-recherche-1.png"
+    },
+    {
+      "id": "92cb53436663c378c94bd2e6ba251384",
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site c...",
+      "published": "2026-12-17T07:14:15+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg"
+    },
+    {
+      "id": "e35b5c1dc059e7df6fc5cfe1087db6c3",
+      "title": "En 2027, votre sécurité sur Internet ne doit plus être une option #sponso",
+      "link": "https://korben.info/votre-securite-ne-doit-plus-etre-une-option.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Les fuites de données ne s'arrêteront pas en 2027. Ménage numérique, double authentification, mises à jour et VPN : de quoi limiter la casse, avec les nouveautés Surfshark.",
+      "published": "2026-12-17T07:04:53+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/votre-securite-ne-doit-plus-etre-une-option/votre-securite-ne-doit-plus-etre-une-option-1.png"
+    },
+    {
+      "id": "3e976497d1a1ee799dfaea31b6a71509",
+      "title": "Anna's Archive, coupé de ses serveurs, annonce sa probable fin",
+      "link": "https://korben.info/annas-archive-fermeture.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Coupée de ses serveurs, la bibliothèque fantôme annonce sa fin probable. Les dons ne seront pas remboursés, et une clé PGP doit authentifier toute annonce officielle.",
+      "published": "2026-12-17T07:04:27+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/annas-archive-fermeture/annas-archive-fermeture-1.png"
+    },
+    {
+      "id": "8971a77634036fe195fe9d0538001665",
+      "title": "Prélèvement apple.com/bill Cork - Qu'avez-vous payé ?",
+      "link": "https://korben.info/apple-com-bill-cork-prelevement-inconnu-iphone.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Prélèvement apple.com/bill ou Apple Cork sur votre relevé ? Comment identifier l'achat exact, résilier un abonnement ou demander un remboursement.",
+      "published": "2026-12-17T06:30:00+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/apple-com-bill-cork-prelevement-inconnu-iphone/apple-com-bill-cork-prelevement-inconnu-iphone-1.png"
+    },
+    {
+      "id": "7cd340b42f9136cb402053d1dbd283a5",
+      "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
+      "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
+      "summary": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, ...",
+      "published": "2026-12-17T05:58:15+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "7b42b0b49ce3d66d3792661f6fc45ba8",
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in th...",
+      "published": "2026-12-17T05:16:22+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg"
+    },
     {
       "id": "167d5ea55f62bdd117fa2fa59cf1a29e",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -193,26 +373,6 @@
       "image": ""
     },
     {
-      "id": "288797ec352a92529c56a01aaec11215",
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access a...",
-      "published": "2026-12-16T15:28:51+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "3e63d97b30a1cb0f2316e3783bd7c926",
-      "title": "Quand votre MacBook Air trahit vos frappes sur le clavier",
-      "link": "https://korben.info/keytremor-macbook-accelerometre-clavier.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Sur les MacBook Air M3 à M5, un programme lancé depuis le compte administrateur connecté peut deviner vos frappes via le capteur de mouvement, sans invite. Sur un Air M5, l'accès restait ouvert sous macOS 27.3 le 15 d...",
-      "published": "2026-12-16T15:18:58+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/keytremor-macbook-accelerometre-clavier/keytremor-macbook-accelerometre-clavier-1.png"
-    },
-    {
       "id": "c764ddd33da0bcf11f6817ae33f1996f",
       "title": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
       "link": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
@@ -221,106 +381,6 @@
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
-    },
-    {
-      "id": "64bb06e8a579fc8dfe0fbc95c3234677",
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrus...",
-      "published": "2026-12-16T15:16:11+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg"
-    },
-    {
-      "id": "d53ac7479198ca6b70483faf1589bffe",
-      "title": "The G-Lab Keyz Elite - trois claviers mécaniques hot-swap de 80 à 110 euros",
-      "link": "https://korben.info/the-g-lab-keyz-elite-trois-claviers-mecaniques-hot-swap-de-80-a-110-euros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "The G-Lab propose trois claviers mécaniques hot-swap sans fil Keyz Elite : le 200 BW (65 %, 69 touches, 79,99 €), le 300 GRW (75 %, 83 touches, 89,99 €) et le 450 WB (96 %, 98 touches, écran LCD, 109,99 €). Tous ont d...",
-      "published": "2026-12-16T15:00:53+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/the-g-lab-keyz-elite-trois-claviers-mecaniques-hot-swap-de-80-a-110-euros/the-g-lab-keyz-elite-trois-claviers-mecaniques-hot-swap-de-80-a-110-euros-1.jpg"
-    },
-    {
-      "id": "d1f7bc7f5516f760a8508ab0c73d3acb",
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intellig...",
-      "published": "2026-12-16T15:00:10+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "17d79b21c87a09524eee7cdd02c7a221",
-      "title": "App Xbox PC réécrite en Rust avec -2 sec de démarrage et +70 % de mémoire en moins",
-      "link": "https://korben.info/xbox-pc-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Les Insiders peuvent essayer une app Xbox PC réécrite en Rust qui s'affiche en 1,7 seconde selon Microsoft. Ses chiffres sont internes, et un essai extérieur signale des fermetures.",
-      "published": "2026-12-16T14:17:27+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/xbox-pc-rust/xbox-pc-rust-1.png"
-    },
-    {
-      "id": "ec5b5941400760ebfa4f85c4d3ed7fc8",
-      "title": "Geardox - L'émulateur DOS qui reconnaît les jeux pour utiliser la bonne config",
-      "link": "https://korben.info/geardox-emulateur-dos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Geardox émule un PC du 386 au Pentium et règle seul la machine des jeux de sa base. Essayé sur Quake shareware, il démarre direct sur un Pentium 133. Setup, ROM MIDI et préversion restent à gérer.",
-      "published": "2026-12-16T13:14:59+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/geardox-emulateur-dos/geardox-emulateur-dos-1.png"
-    },
-    {
-      "id": "acbf7edb303b7fe30207a6c3ef7a5538",
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of...",
-      "published": "2026-12-16T12:54:08+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg"
-    },
-    {
-      "id": "44c59371b65cf227f69c8992eaabe43e",
-      "title": "GTA 6 - Jason joue à la PS2 mais vous pas encore",
-      "link": "https://korben.info/gta-6-ps2-tele.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Selon son auteur, un émulateur PS2 fait tourner Vice City Stories sur la console du jeu, sur une PS5 Pro jailbreakée. Le mod est annoncé, mais pas encore disponible.",
-      "published": "2026-12-16T12:49:17+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/gta-6-ps2-tele/gta-6-ps2-tele-1.png"
-    },
-    {
-      "id": "c7008cb3b584151200c6471f1cf8d3ce",
-      "title": "Votre TV est-elle réglée pour réussir ses tests ?",
-      "link": "https://korben.info/rtings-firmware-tv-triche.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Rtings a trouvé son nom dans le firmware de TV LG, Samsung, TCL et Hisense. Ses contre-tests séparent le vrai correctif des réglages qui ne tiennent que dans les conditions du test.",
-      "published": "2026-12-16T12:07:34+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/rtings-firmware-tv-triche/rtings-firmware-tv-triche-1.jpg"
-    },
-    {
-      "id": "f2bd38aa0ab8dcb236faa855fe5a319d",
-      "title": "Rebuild the planet",
-      "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person a...",
-      "published": "2026-12-16T11:46:04+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQR7I2o2E1FIcR4RO8tnXM4H4DaileZUTMK-d7vzV1XNj1BMddHv2oTSd2IPMTI8KIffU_8_DQH0p0Lv84cGgW3NyeZy2qNf2fWBepWgMPAvX5bQZYLKBbsQKjJG8KqHC_bLdLxSWI5zlJo-eA44MI_e9JLpxoB6snWfOoZve6NKDHV2ZCjA4Bs1KnNo/s1600/planet.jpg"
-    },
-    {
-      "id": "443ad682be0812f57601291839a64415",
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnera...",
-      "published": "2026-12-16T11:24:34+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzeOmIGockMYA-ASHPzAp7CBaXuoNO6TAFkHaEL3s3mM99G-iSvdk_pcApOTpdmVo9177_kQRuXSGVJl6uIh9yG7Ni950KM9sMkVoOloxy0s-ECSx6F00baIi-GijQCt8Jrobl4i0OGb5nk4xdeUa1ZIkcwZFfbUgmPkPtrCcucN4ACpqXuwjAbmqDIh4E/s1600/gitlab-exiftool.jpg"
     },
     {
       "id": "5c4c580e555f245d80d7876dc33e0617",
@@ -333,71 +393,11 @@
       "image": ""
     },
     {
-      "id": "4d944c15799c97bc45d0a160453a6822",
-      "title": "Ransomwares et VMware Tools - Verrouillez d'abord l'ESXi",
-      "link": "https://korben.info/vmware-faille-ransomware-cisa.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "La CISA range une faille VMware Tools de 2023 parmi celles utilisées par des ransomwares. Elle exige déjà un compte d'administration de l'ESXi, donc c'est l'hyperviseur qu'il faut verrouiller en priorité.",
-      "published": "2026-12-16T11:09:34+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/vmware-faille-ransomware-cisa/vmware-faille-ransomware-cisa-1.png"
-    },
-    {
       "id": "ef5061580789c36253a1bc5a089c081c",
       "title": "Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max",
       "link": "https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/",
       "summary": "Pour Noël, le mini PC VZMORE iX9 Max passe à 839,16 € au lieu de 1 149 € (-27 %) et l'AX9 Max descend à 1 310 €. Voici les codes promo à utiliser sur Amazon. Le post Le top du mini-PC chez VZMORE : les offres de Noël ...",
       "published": "2026-12-16T10:35:02+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "15a5c83e1089e94b92407f139badb008",
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS s...",
-      "published": "2026-12-16T10:24:02+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg"
-    },
-    {
-      "id": "2f7a862604c650f611aea62c84438c93",
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to ren...",
-      "published": "2026-12-16T07:14:09+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg"
-    },
-    {
-      "id": "a36e8c8378990358c3b29e0b25a864b7",
-      "title": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
-      "link": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
-      "summary": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires. Le post NemesIIS Autohunt : ce ver informatique pirate tou...",
-      "published": "2026-12-16T06:58:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "74141af9f2a063c5cd05b7bd662d56fb",
-      "title": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
-      "link": "https://www.it-connect.fr/lyria-4-google-ia-musique/",
-      "summary": "Lyria 4, le nouveau modèle d'IA musique de Google, compose à partir de vos enregistrements et retouche un seul passage d'un morceau. Voici les nouveautés. Le post Lyria 4 : Google veut faire de son IA un vrai producte...",
-      "published": "2026-12-16T06:29:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "051c197ad5d2ab1932651d5aaff4f905",
-      "title": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
-      "link": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
-      "summary": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir. Le post ONLYOFFICE Workspace : la faille CVE-2026-142119 es...",
-      "published": "2026-12-16T05:53:40+00:00",
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
