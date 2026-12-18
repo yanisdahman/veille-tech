@@ -1,7 +1,107 @@
 {
-  "last_updated": "2026-12-18T11:56:48.804806+00:00",
+  "last_updated": "2026-12-18T17:27:27.420230+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "c2fa162b0a44fbe5168990ce289db8d8",
+      "title": "hotd0g - Une faille iPhone ouvre vos photos aux apps piégées",
+      "link": "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Déposée sur GitHub avec son code le 11 décembre, la faille hotd0g permet à une app installée puis lancée de lire vos photos et les données des autres apps. Aucun correctif identifié pour l'instant.",
+      "published": "2026-12-18T15:31:27+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/hotd0g-faille-ios-siri-raccourcis/hotd0g-faille-ios-siri-raccourcis-1.jpg"
+    },
+    {
+      "id": "306557d1ab90fbc6c04d7dc5b790a6d8",
+      "title": "TableTop-Beamer - Pour animer vos jeux de plateau",
+      "link": "https://korben.info/tabletop-beamer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "TableTop-Beamer anime vos plateaux avec un projecteur courte focale au plafond, un Raspberry Pi et un PC sous Linux ou Windows. Caméra et adversaire IA sont réservés à Nemesis et Nemesis: Lockdown.",
+      "published": "2026-12-18T15:04:25+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/tabletop-beamer/tabletop-beamer-1.jpg"
+    },
+    {
+      "id": "810086a93fe7404388bb85a665a9f237",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security test...",
+      "published": "2026-12-18T15:00:10+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "0d583751cea314982a451f6210c6f3d0",
+      "title": "Enshittification Index - Quand les services web empirent",
+      "link": "https://korben.info/everything-is-shit-now-enshittification.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Un site recense 477 dégradations de services en ligne, datées et sourcées avec des liens d'archives. Six fiches tirées au hasard tiennent face à leurs sources.",
+      "published": "2026-12-18T14:49:21+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/everything-is-shit-now-enshittification/everything-is-shit-now-enshittification-1.jpg"
+    },
+    {
+      "id": "f0747f8e3814795d523cf942aeb872ff",
+      "title": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
+      "link": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "L'EFF sort une extension libre qui retire les résumés IA de Google et Bing en modifiant l'adresse de recherche. Côté Google, l'astuce n'a rien d'officiel.",
+      "published": "2026-12-18T14:24:19+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/eff-just-the-links-resumes-ia/eff-just-the-links-resumes-ia-1.png"
+    },
+    {
+      "id": "c00296ae85fcdc64e59fddb3839468e8",
+      "title": "Test du SanDisk Extreme PRO V3, 2 To en USB4 pour les gros transferts",
+      "link": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Le SanDisk Extreme PRO Portable SSD V3 en 2 To fonctionne en USB4 à 40 Gbit/s, avec des débits annoncés jusqu'à 4 000 Mo/s en lecture et 3 800 Mo/s en écriture, et environ 2 500 Mo/s constatés. Il pèse 65 g, est certi...",
+      "published": "2026-12-18T13:58:06+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts-1.jpg"
+    },
+    {
+      "id": "ed8b77ef9866757d1a87ca85ca03d9c8",
+      "title": "macOS sur Raspberry Pi 5 - Le doute tombe, la lenteur reste",
+      "link": "https://korben.info/projectmalum-macos-raspberry-pi-5.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Jeff Geerling a fait démarrer macOS 27.2 sur son Raspberry Pi 5 avec Project Malum, à 1 ou 2 images par seconde au départ. Le nouvel installateur, qui exige un Mac Apple silicon, n'a pas encore été essayé sur un vrai ...",
+      "published": "2026-12-18T12:02:32+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/projectmalum-macos-raspberry-pi-5/projectmalum-macos-raspberry-pi-5-1.jpg"
+    },
+    {
+      "id": "c3c0f0e52588f7e41edd9a15860878fb",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers ...",
+      "published": "2026-12-18T12:02:23+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg"
+    },
+    {
+      "id": "e821672f2b4f42df80e702830ec7812e",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign ...",
+      "published": "2026-12-18T11:37:38+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg"
+    },
+    {
+      "id": "7c68cfde12c5c110f4e5a4888c1c3a08",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications...",
+      "published": "2026-12-18T11:25:19+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg"
+    },
     {
       "id": "cf97071cb9144c89b2981965c7f615de",
       "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
@@ -93,16 +193,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg"
     },
     {
-      "id": "e860d8a0b8da9c092213c40ceb859b7f",
-      "title": "UnhobbleX - Le PhysX CPU passe au multicœur",
-      "link": "https://korben.info/physx-cpu-multicoeur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Un outil open source répartit sur plusieurs cœurs le PhysX CPU de sept jeux comme Borderlands 2 ou Metro (hors Redux). Les gains affichés sont ceux de l'auteur, et c'est surtout sur Radeon ou Arc que ça change la donne.",
-      "published": "2026-12-18T08:34:23+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/physx-cpu-multicoeur/physx-cpu-multicoeur-1.jpg"
-    },
-    {
       "id": "f73e683f885497a8665d4f031f68a95c",
       "title": "1Password links November security breach to fake job interview",
       "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
@@ -111,36 +201,6 @@
       "source": "Bleeping Computer",
       "category": "cybersecurite",
       "image": ""
-    },
-    {
-      "id": "8e7b7a276845f1926585ab654534382d",
-      "title": "Windows 11 - Réinstaller via Windows Update vous permet de garder vos fichiers",
-      "link": "https://korben.info/windows-11-mise-a-jour-echec-99.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "La mise à jour de décembre de Windows 11 échoue sur certains PC avec l'erreur 0x800f081f. La réinstallation proposée par Microsoft garde applications, fichiers et paramètres.",
-      "published": "2026-12-18T08:09:34+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/windows-11-mise-a-jour-echec-99/windows-11-mise-a-jour-echec-99-1.jpg"
-    },
-    {
-      "id": "280b939039c012bb219d23988a8ecee6",
-      "title": "Magnolia - Bientôt des certificats post-quantiques gratuits",
-      "link": "https://korben.info/magnolia-ca-post-quantique.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Geomys lance Magnolia, une autorité de certification post-quantique gratuite opérée depuis l'Europe. Aucun navigateur ne reconnaît encore ses certificats par défaut : ce que changent ces certificats Merkle, où en sont...",
-      "published": "2026-12-18T07:55:10+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/magnolia-ca-post-quantique/magnolia-ca-post-quantique-1.jpg"
-    },
-    {
-      "id": "468d1a0dafa2c02eea4db492e4487dbd",
-      "title": "NTFS-3G enfin corrigé - Un vrai bordel qui vous oblige à vérifier vos fichiers compressés",
-      "link": "https://korben.info/ntfs-3g-2026-12-corruption.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "NTFS-3G 2026.12.17 répare deux régressions qui touchent les fichiers NTFS compressés. Qui est exposé, comment le vérifier, et pourquoi la mise à jour ne répare pas les fichiers déjà abîmés.",
-      "published": "2026-12-18T07:01:26+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/ntfs-3g-2026-12-corruption/ntfs-3g-2026-12-corruption-1.jpg"
     },
     {
       "id": "0d14d561361457af96e78ff8fae8557c",
@@ -193,16 +253,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png"
     },
     {
-      "id": "9ca6920b0a13eae8355d42909a0c2342",
-      "title": "Booking.com - Les data des pièces d'identité vérifiées ont fuité",
-      "link": "https://korben.info/booking-com-fuite-prestataire-verification-identite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Un prestataire de vérification d'identité utilisé par Booking.com a subi une fuite. Ni son nom ni le nombre de personnes touchées ne sont connus : voici quoi surveiller si vous recevez l'avis.",
-      "published": "2026-12-17T22:52:20+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/booking-com-fuite-prestataire-verification-identite/booking-com-fuite-prestataire-verification-identite-1.png"
-    },
-    {
       "id": "c8549a2b56d0662668fb08f5b09a559a",
       "title": "Booking.com warns of third-party breach exposing ID verification data",
       "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
@@ -213,26 +263,6 @@
       "image": ""
     },
     {
-      "id": "0ce857eed65e40e3bfdb94fbc9fac0fa",
-      "title": "Spotify va vous permettre de streamer en privé vos propres fichiers audio",
-      "link": "https://korben.info/spotify-fichiers-audio-perso.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Spotify teste un import qui fait suivre vos fichiers audio sur tous vos appareils, avec partage de la musique éligible à dix personnes. Mais la bêta plafonne à 10 h en gratuit et 100 h en Premium, et la France n'est p...",
-      "published": "2026-12-17T20:18:06+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/spotify-fichiers-audio-perso/spotify-fichiers-audio-perso-1.png"
-    },
-    {
-      "id": "82746cbd4799e49463a91143a955515a",
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js projec...",
-      "published": "2026-12-17T19:48:21+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg"
-    },
-    {
       "id": "913b19c7d1c9700a72ea1ec39b7dbb06",
       "title": "Redis suffers security breach exposing customer database backups",
       "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
@@ -241,16 +271,6 @@
       "source": "Bleeping Computer",
       "category": "cybersecurite",
       "image": ""
-    },
-    {
-      "id": "b44598bad5f951dc37fbf606bdb614be",
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather ...",
-      "published": "2026-12-17T18:55:47+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg"
     },
     {
       "id": "98b20acd212a1096bb10c7ba1ac629ba",
@@ -291,26 +311,6 @@
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
-    },
-    {
-      "id": "f6ca43abc91e177f9b733e0a6518ec55",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential c...",
-      "published": "2026-12-17T15:01:11+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "7d5ec1676312d69a0161e98503cbcc64",
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to ...",
-      "published": "2026-12-17T14:55:00+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg"
     },
     {
       "id": "c4cd87e27687a0ab4e37f4f17c35c8ed",
@@ -443,16 +443,6 @@
       "image": ""
     },
     {
-      "id": "ecae2b772bc406743282ff50754fe9eb",
-      "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un dé...",
-      "published": "2026-12-10T00:00:00+00:00",
-      "source": "CERT-FR",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "8626955c1ca06799d70a09f332049d76",
       "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
@@ -463,11 +453,21 @@
       "image": ""
     },
     {
-      "id": "1d755cd2bd0c3c0ceeaa03ae9bb3e7b5",
-      "title": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une at...",
-      "published": "2026-12-09T00:00:00+00:00",
+      "id": "d63084fc4143c3849172b5970676c555",
+      "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
+      "summary": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contour...",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "CERT-FR",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "626c997e35be993eca7642e6faf8c977",
+      "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "published": "2026-12-10T00:00:00+00:00",
       "source": "CERT-FR",
       "category": "cybersecurite",
       "image": ""
