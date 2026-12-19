@@ -1,11 +1,21 @@
 {
-  "last_updated": "2026-12-19T16:28:50.692922+00:00",
+  "last_updated": "2026-12-19T20:51:02.674210+00:00",
   "count": 50,
   "articles": [
     {
-      "id": "cd7534d4e98b41c2c2cfb9b0fc6cb39b",
-      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-      "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "id": "1a60b090c649dd305b14f1659bfa0170",
+      "title": "Livres piratés - Meta rattrapé par son client BitTorrent",
+      "link": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Les auteurs qui poursuivent Meta l'accusent d'avoir redistribué des livres piratés en les téléchargeant via BitTorrent. Meta a jusqu'au 12 janvier pour répondre.",
+      "published": "2026-12-19T18:13:40+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/meta-seeder-annas-archive/meta-seeder-annas-archive-1.jpg"
+    },
+    {
+      "id": "40dc573059c285e42e5d2eee9a7ec8a3",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic'...",
       "published": "2026-12-19T15:26:32+00:00",
       "source": "Bleeping Computer",
@@ -16,7 +26,7 @@
       "id": "ecd0fad2c987b857cb807154d594b53d",
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
       "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
       "published": "2026-12-19T15:17:34+00:00",
       "source": "Bleeping Computer",
       "category": "cybersecurite",
@@ -271,16 +281,6 @@
       "source": "Korben",
       "category": "outils",
       "image": "https://korben.info/epstein-papiers-dechiquetes-ia/epstein-papiers-dechiquetes-ia-1.jpg"
-    },
-    {
-      "id": "b441ca7755c9ea24e6e75dff043738cc",
-      "title": "macOS livrait son trousseau Système à tout programme local qui en faisait la demande",
-      "link": "https://korben.info/macos-securityd-cle-trousseau-systeme.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Le service securityd remettait la clé maître du trousseau Système à n'importe quel programme local, sans mot de passe. Apple a corrigé la faille dans macOS 27.3 — et non, ce ne sont pas vos mots de passe Safari qui ét...",
-      "published": "2026-12-18T09:54:11+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/macos-securityd-cle-trousseau-systeme/macos-securityd-cle-trousseau-systeme-1.jpg"
     },
     {
       "id": "97b002146caffb26e8ffbd8b313d8b36",
