@@ -1,7 +1,47 @@
 {
-  "last_updated": "2026-12-19T03:46:32.538846+00:00",
+  "last_updated": "2026-12-19T11:27:26.446454+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "7425369538dae16b645ffe9fa8459a68",
+      "title": "Origami Studio est libre, mais pas encore dispo ailleurs que sous Mac",
+      "link": "https://korben.info/origami-studio-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Meta publie le code d'Origami Studio sous licence Apache 2.0. Les forks sont permis, mais la compilation fournie exige un Mac Apple silicon.",
+      "published": "2026-12-19T07:30:08+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/origami-studio-open-source/origami-studio-open-source-1.jpg"
+    },
+    {
+      "id": "5ba3bfdccb9f711365ab342683bcfe17",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server ...",
+      "published": "2026-12-19T07:23:54+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png"
+    },
+    {
+      "id": "3168de08d3d1e0d11e09024c10213464",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help pers...",
+      "published": "2026-12-19T06:57:04+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png"
+    },
+    {
+      "id": "ad8422c48c22590f4ede1985557fda64",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known...",
+      "published": "2026-12-19T06:49:06+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg"
+    },
     {
       "id": "bbbc4270718a907ce688912bdc3765b4",
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -223,16 +263,6 @@
       "image": "https://korben.info/macos-securityd-cle-trousseau-systeme/macos-securityd-cle-trousseau-systeme-1.jpg"
     },
     {
-      "id": "317eea3363e7b361c14ee4bb59e8e023",
-      "title": "Comment faire taire un créateur de contenu en 6 étapes",
-      "link": "https://korben.info/faire-taire-createur-contenu-tuto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Un faux tuto pour apprenti dictateur : attendre la story de trop, sortir le bélier à 7 h, garder au chaud, puis couper le micro avant tout jugement. Parfaitement théorique, évidemment.",
-      "published": "2026-12-18T09:22:34+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/faire-taire-createur-contenu-tuto/faire-taire-createur-contenu-tuto-1.jpg"
-    },
-    {
       "id": "97b002146caffb26e8ffbd8b313d8b36",
       "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
@@ -261,36 +291,6 @@
       "source": "Bleeping Computer",
       "category": "cybersecurite",
       "image": ""
-    },
-    {
-      "id": "0d14d561361457af96e78ff8fae8557c",
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in...",
-      "published": "2026-12-18T06:04:58+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg"
-    },
-    {
-      "id": "2bf3e29d8fa56c77474c649c037e293d",
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escala...",
-      "published": "2026-12-18T06:00:54+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg"
-    },
-    {
-      "id": "fc3cadf8b7d62c957794f7f15eccc824",
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442...",
-      "published": "2026-12-18T05:21:43+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg"
     },
     {
       "id": "c8549a2b56d0662668fb08f5b09a559a",
