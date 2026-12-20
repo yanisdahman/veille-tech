@@ -1,7 +1,57 @@
 {
-  "last_updated": "2026-12-20T11:36:11.740331+00:00",
+  "last_updated": "2026-12-20T16:46:35.115757+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "8b5c4af75868c9ebad42308b112ae277",
+      "title": "SpannerCG ou CodeGraph - Quel graphe de code pour vos agents ?",
+      "link": "https://korben.info/google-code-graph-agents-tokens.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Google annonce jusqu'à 50 % de tokens en moins pour les agents de code avec SpannerCG, qui partage l'index d'une équipe dans Spanner, un service payant. En solo, CodeGraph a indexé et servi le même petit projet lors d...",
+      "published": "2026-12-20T16:00:31+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/google-code-graph-agents-tokens/google-code-graph-agents-tokens-1.jpg"
+    },
+    {
+      "id": "77e01af411a6c5d9f224da0b9d78b435",
+      "title": "Bield - Pour gérer au même endroit vos machines Tailscale ou Headscale",
+      "link": "https://korben.info/bield-tableau-de-bord-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Bield réunit l'état, la santé, le terminal et Docker de vos machines Tailscale ou Headscale. En échange, ses admins ont un shell sur chaque machine qu'il joint en SSH.",
+      "published": "2026-12-20T15:43:49+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/bield-tableau-de-bord-tailscale/bield-tableau-de-bord-tailscale-1.jpg"
+    },
+    {
+      "id": "63d960f596876d1e18e6b2dc7377be35",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "published": "2026-12-20T15:26:44+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "711c5dba8c6aeb41632feb2567599ea6",
+      "title": "OpenBattlenet - Un Battle.net libre sous Linux, à vos risques et périls",
+      "link": "https://korben.info/openbattlenet-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Le créateur de GE-Proton publie un launcher Battle.net libre pour Linux. Il se passe de l'appli officielle, mais Blizzard ne l'autorise pas et votre compte reste exposé.",
+      "published": "2026-12-20T15:11:22+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/openbattlenet-linux/openbattlenet-linux-1.jpg"
+    },
+    {
+      "id": "226a5e1ec3951d3ab9af04b16d26778c",
+      "title": "Mortal Kombat Platinum - Reptile enfin jouable dans le MK de 92",
+      "link": "https://korben.info/mortal-kombat-platinum-remaster-fan.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Une refonte HD du Mortal Kombat d'arcade de 1992, faite par des fans, est sur GitHub avec Reptile jouable. Ce sont des exécutables en preview, sans code source ni licence déclarée, et le paquet Linux embarque déjà gra...",
+      "published": "2026-12-20T11:40:06+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/mortal-kombat-platinum-remaster-fan/mortal-kombat-platinum-remaster-fan-1.jpg"
+    },
     {
       "id": "96453745c2d1e427cbaf963e4b887bec",
       "title": "1Password - Un réglage pour ne pas faire fuiter vos adresses e-mails",
@@ -183,36 +233,6 @@
       "image": "https://korben.info/everything-is-shit-now-enshittification/everything-is-shit-now-enshittification-1.jpg"
     },
     {
-      "id": "f0747f8e3814795d523cf942aeb872ff",
-      "title": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
-      "link": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "L'EFF sort une extension libre qui retire les résumés IA de Google et Bing en modifiant l'adresse de recherche. Côté Google, l'astuce n'a rien d'officiel.",
-      "published": "2026-12-18T14:24:19+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/eff-just-the-links-resumes-ia/eff-just-the-links-resumes-ia-1.png"
-    },
-    {
-      "id": "c00296ae85fcdc64e59fddb3839468e8",
-      "title": "Test du SanDisk Extreme PRO V3, 2 To en USB4 pour les gros transferts",
-      "link": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Le SanDisk Extreme PRO Portable SSD V3 en 2 To fonctionne en USB4 à 40 Gbit/s, avec des débits annoncés jusqu'à 4 000 Mo/s en lecture et 3 800 Mo/s en écriture, et environ 2 500 Mo/s constatés. Il pèse 65 g, est certi...",
-      "published": "2026-12-18T13:58:06+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts-1.jpg"
-    },
-    {
-      "id": "ed8b77ef9866757d1a87ca85ca03d9c8",
-      "title": "macOS sur Raspberry Pi 5 - Le doute tombe, la lenteur reste",
-      "link": "https://korben.info/projectmalum-macos-raspberry-pi-5.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Jeff Geerling a fait démarrer macOS 27.2 sur son Raspberry Pi 5 avec Project Malum, à 1 ou 2 images par seconde au départ. Le nouvel installateur, qui exige un Mac Apple silicon, n'a pas encore été essayé sur un vrai ...",
-      "published": "2026-12-18T12:02:32+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/projectmalum-macos-raspberry-pi-5/projectmalum-macos-raspberry-pi-5-1.jpg"
-    },
-    {
       "id": "c3c0f0e52588f7e41edd9a15860878fb",
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
@@ -263,31 +283,11 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg"
     },
     {
-      "id": "1d268491a1c4e478531ab2976da21742",
-      "title": "Mes pages vues explosaient. Mais qui lisait vraiment le site ?",
-      "link": "https://korben.info/meta-webindexer-stats-gonflees.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Mon trafic grimpait, mes visiteurs uniques non. Une fois les robots vérifiés mis de côté, Meta-WebIndexer pesait à lui seul un tiers des pages servies. Voici comment faire le tri chez vous.",
-      "published": "2026-12-18T10:47:01+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/meta-webindexer-stats-gonflees/meta-webindexer-stats-gonflees-1.jpg"
-    },
-    {
       "id": "bfb4a13791ea72a5beebc59c25a086f5",
       "title": "Deloitte data breach exposed info of nearly 390,000 employees",
       "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
       "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
       "published": "2026-12-18T10:20:40+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "97b002146caffb26e8ffbd8b313d8b36",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-      "published": "2026-12-18T09:16:32+00:00",
       "source": "Bleeping Computer",
       "category": "cybersecurite",
       "image": ""
