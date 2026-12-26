@@ -1,7 +1,57 @@
 {
-  "last_updated": "2026-12-26T12:22:48.120147+00:00",
+  "last_updated": "2026-12-26T21:21:03.525120+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "f23b5196c6d657b88a0b559421f352d5",
+      "title": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
+      "link": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
+      "summary": "Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ? Le post Linux : une porte dérobée est restée cachée un an dans Anacro...",
+      "published": "2026-12-26T20:50:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "740bbad7b9667cd049589ec16e0310e3",
+      "title": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
+      "link": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/",
+      "summary": "ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer. Le post ZeroTier piraté : pourquoi il faut recréer vos réseaux VP...",
+      "published": "2026-12-26T20:08:49+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "5d157c83bdc5f00674b66f6591658ee5",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "published": "2026-12-26T16:49:38+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "58671b56e9ea38b93bb0ee1b8fb07658",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency...",
+      "published": "2026-12-26T15:32:34+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "cfb0f0169c4849baa286df8129a77588",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. ...",
+      "published": "2026-12-26T14:31:40+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
     {
       "id": "1c070819cdf95d6ae06febb3e0c99922",
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -263,16 +313,6 @@
       "image": ""
     },
     {
-      "id": "5cce2f81bf869afb243308eb1b03ed5a",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "published": "2026-12-23T20:19:22+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "45f2ea7960ee42781a773e9eef606fb4",
       "title": "Un employé de Tailscale bricole un client pour Windows 98",
       "link": "https://korben.info/tailscale-windows-98-hack-week.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -283,16 +323,6 @@
       "image": "https://korben.info/tailscale-windows-98-hack-week/tailscale-windows-98-hack-week-1-dc775b37.jpg"
     },
     {
-      "id": "91447f062442fe4cee8fe2f884c33009",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "published": "2026-12-23T18:33:14+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "435f200de80f8a49d89c4f7d6d1ac09f",
       "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
       "link": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
@@ -300,16 +330,6 @@
       "published": "2026-12-23T18:20:00+00:00",
       "source": "IT-Connect",
       "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "22c425191a5df83062e74c75d90c5f0b",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "published": "2026-12-23T17:40:49+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
       "image": ""
     },
     {
@@ -378,26 +398,6 @@
       "link": "https://www.it-connect.fr/immich-4-0-nouveautes/",
       "summary": "immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître. Le post immich 4.0 est là : connexion par passkey, photos HDR… Quelle...",
       "published": "2026-12-23T07:50:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "41230599f0b15e2f712385d1f46b86eb",
-      "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
-      "link": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
-      "summary": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant. Le post Windows 11 : Microsoft va supprimer le BIOS Legacy, ...",
-      "published": "2026-12-23T06:00:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "596e0449e649fd44b1561c88a6b56f87",
-      "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
-      "link": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
-      "summary": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille. Le post RCS2Shell : des messages RCS piégés permettaient de pira...",
-      "published": "2026-12-23T05:00:00+00:00",
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
