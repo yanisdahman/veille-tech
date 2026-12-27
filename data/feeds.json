@@ -1,7 +1,87 @@
 {
-  "last_updated": "2026-12-27T12:37:40.006334+00:00",
+  "last_updated": "2026-12-27T21:51:55.356300+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "9d83e2538dc692a78230019885fd863b",
+      "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+      "link": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
+      "summary": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait. Le post Les créateurs d’OpenCode lancent Blood, un langage de...",
+      "published": "2026-12-27T18:39:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "ed56047a18a22255ade6d245e8a8d4b2",
+      "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
+      "link": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
+      "summary": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés. Le post Mac M5 : Asahi Linux démarre, mais ne dites pas encore...",
+      "published": "2026-12-27T17:16:50+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "41c92a4d6119cbf7e824b6438c8b1ba8",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "published": "2026-12-27T16:40:59+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "fbd477843fa87354d0968465b9129b1a",
+      "title": "Caviar - Censurez vos PDF sans laisser le texte dessous",
+      "link": "https://korben.info/caviar-caviardage-pdf-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Un rectangle noir dessiné sur un PDF peut laisser le texte copiable. Caviar refait chaque page en image sur Mac, mais la relecture vous revient.",
+      "published": "2026-12-27T16:34:26+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/caviar-caviardage-pdf-mac/caviar-caviardage-pdf-mac-1-b4eab8fd.png"
+    },
+    {
+      "id": "a95c607756da0ce39d20d0ec57005fc6",
+      "title": "eMule Qt - Le Low ID n'est plus une fatalité",
+      "link": "https://korben.info/emule-qt-nat-traversal.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Ce portage d'eMule relie deux clients Low ID compatibles sans ouvrir de port. Si vous y ajoutez un compte premium d'hébergeur, une case est à décocher.",
+      "published": "2026-12-27T16:04:15+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/emule-qt-nat-traversal/emule-qt-nat-traversal-1-0fe27d47.webp"
+    },
+    {
+      "id": "62db2e6ed555af413fbbb913aee22f69",
+      "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
+      "link": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
+      "summary": "Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez. Le post Cette faille corrigée par iOS 27.3.1 permettait de pirater...",
+      "published": "2026-12-27T16:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "7ebb91e14fbc3af3f2d799ed1c47c870",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "published": "2026-12-27T15:37:46+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "b119c9847249e95996dcc8ca4da0b4e6",
+      "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
+      "link": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
+      "summary": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer. Le post MongoDB (CVE-2026-155101) : cette faille critique permet de...",
+      "published": "2026-12-27T13:28:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
     {
       "id": "413ff4dc5cfd82b9929ace1439773ab4",
       "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
@@ -313,91 +393,11 @@
       "image": ""
     },
     {
-      "id": "3bf68644731f633c333389c22522ece1",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "published": "2026-12-24T09:49:51+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "5e7e9fc3a83b640143bdfa6de946bea1",
-      "title": "Kassis 1.2 - Nouveau look et des modèles locaux plus légers",
-      "link": "https://korben.info/kassis-1-2-dictee-vocale-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Kassis 1.2.0, mon app de dictée vocale locale pour Mac, refait son interface et accueille Cohere Transcribe 2, Whisper Turbo Q5, Hy-MT3 et Qwen 3.5.",
-      "published": "2026-12-24T08:50:30+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/kassis-1-2-dictee-vocale-mac/kassis-1-2-dictee-vocale-mac-1-fcb80a59.png"
-    },
-    {
-      "id": "3bb8d86b7707cf021e27059303ea6a2b",
-      "title": "Tables - Un mini-tableur inspiré d'Apple Notes",
-      "link": "https://korben.info/tables-tableur-natif-macos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Tables est un petit tableur Mac inspiré d'Apple Notes. Dans la version 0.1.3 compilée sous Linux, quatre montants à virgule donnent un total de 0.",
-      "published": "2026-12-24T08:35:12+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/tables-tableur-natif-macos/tables-tableur-natif-macos-1-a37d3960.jpg"
-    },
-    {
       "id": "5168e18e14ea24aeed46ab1d23833386",
       "title": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
       "link": "https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/",
       "summary": "Microsoft a publié deux fonds d'écran gratuits pour Windows 11, inspirés du Bliss de Windows XP : version jour, version nuit. Voici où les télécharger en 5K. Le post Windows XP : Microsoft remixe le fond d’écran Bliss...",
       "published": "2026-12-24T06:00:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "9385e5e954eeb49563cd71ea1efc9557",
-      "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
-      "link": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
-      "summary": "Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise. Le post Microsoft Edge pourra synchroniser vos mots de passe ...",
-      "published": "2026-12-23T21:17:24+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "b7f835a33bb90c405e494ac3f3dc5b71",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "published": "2026-12-23T20:56:29+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "435f200de80f8a49d89c4f7d6d1ac09f",
-      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
-      "link": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
-      "summary": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une faille viei...",
-      "published": "2026-12-23T18:20:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "9a93fa1afc459a8b942755832d08dc78",
-      "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
-      "link": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
-      "summary": "Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code. Le post Claude Code : comment connecter votre compte Canva via MCP ? a été publié sur ...",
-      "published": "2026-12-23T17:00:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "180a385a1e18f1de4a987a80c7e5a975",
-      "title": "PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes",
-      "link": "https://www.it-connect.fr/powertoys-0-103-nouveautes/",
-      "summary": "PowerToys 0.103 corrige plus de 24 bugs et blocages, ajoute un menu à la Palette de commandes et colle vos images en JPG. Voici les nouveautés. Le post PowerToys 0.103 est disponible : Microsoft améliore la stabilité ...",
-      "published": "2026-12-23T10:25:00+00:00",
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
