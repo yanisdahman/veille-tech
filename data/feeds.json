@@ -1,7 +1,257 @@
 {
-  "last_updated": "2026-12-29T01:27:36.551436+00:00",
+  "last_updated": "2026-12-29T14:29:37.335605+00:00",
   "count": 50,
   "articles": [
+    {
+      "id": "1c321b154555afdfd3494c62ecc3a415",
+      "title": "J'ai testé Stem Fission, l'IA qui vire la voix des chansons",
+      "link": "https://korben.info/stem-fission.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Stem Fission, le nouveau modèle de Meta, sépare la voix, la batterie, la basse et le reste d'un morceau. Dans mon petit test, v1-Small bat Demucs sur la voix, mais sans carte graphique, il est très lent.",
+      "published": "2026-12-29T13:39:41+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/stem-fission/stem-fission-1-4f1db131.png"
+    },
+    {
+      "id": "2ab46a08646fc3db139281b955a8d97c",
+      "title": "Tailscale - Limitez votre agent IA à une seule machine",
+      "link": "https://korben.info/tailscale-agents-ia-acces-reseau.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Connecté avec votre compte, un agent IA passe pour vous sur votre réseau Tailscale. Voici comment n'y laisser qu'une machine et un port TCP à sa portée, règles essayées en labo sous Headscale.",
+      "published": "2026-12-29T13:25:21+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/tailscale-agents-ia-acces-reseau/tailscale-agents-ia-acces-reseau-1-5408d9c4.png"
+    },
+    {
+      "id": "533b04499c14cb17e7e8d2968e5de66f",
+      "title": "Linux man-pages - Le mainteneur s'arrête, faute de sous",
+      "link": "https://korben.info/linux-man-pages-financement.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Alejandro Colomar suspend son travail sur Linux man-pages, sans date de retour. Vos pages de manuel restent en place, mais l'argent des sponsors ne suffit plus.",
+      "published": "2026-12-29T13:00:27+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/linux-man-pages-financement/linux-man-pages-financement-1-1dac2ee3.png"
+    },
+    {
+      "id": "2eff037582f2eca17260846edfccee19",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The fl...",
+      "published": "2026-12-29T12:46:39+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg"
+    },
+    {
+      "id": "3e6d05a2f506228408121dccd9beb122",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE iden...",
+      "published": "2026-12-29T12:31:15+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg"
+    },
+    {
+      "id": "9b3e16707d05e2528d5185e293b8a240",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "published": "2026-12-29T12:28:42+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "0c5a0935d6fefd81154853782712bad2",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the ...",
+      "published": "2026-12-29T12:15:11+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9mvw6WcdzeNbYb_77FodHlv_ZEZy9fmHjhb2dYkaQQll49EZ-JAUO55BgRl3_q331NaVKzBE8UCxUAWshvXVzQNz_2z0CFHo92-QjW8OojwC3SD6UvVWZLm2fjztN6i5GdZTTbDqMj9FTlvNxvMeI1H3V14Q-u5quNmIRsM4U6pB1cGvd6ExVjE8qGEs/s1600/ctm360.jpg"
+    },
+    {
+      "id": "6115310d38dd0ea7479d377287f03e18",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Soft...",
+      "published": "2026-12-29T12:03:05+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjafgdqS3kdSM0LAuH29oY9hTpRX0JepDZHH612pRoqTiFCl5-MJvv7Z3LdiWEJj1AfjhLzplpfTc2cp45X8Afh3QRYH_8531vRKMZJnICr7ZRSbah-MQUMlMZksWVQQ7pDvyt0JTKpqnxk30YnKiaDHrk8QtjfD3bwag0oLppLcpchRvqOSFYzcDNAe1ZP/s1600/SONICWALL-cve.jpg"
+    },
+    {
+      "id": "7d1d47bd91eec72766ef77d56aec85b6",
+      "title": "Combien coûte un robot ?",
+      "link": "https://korben.info/combien-coute-un-robot.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Aspirateur, tondeuse, chien robot, humanoïde, da Vinci : les prix à connaître fin 2026, et ce que devient l'étiquette d'un robot chinois avec le port et la TVA.",
+      "published": "2026-12-29T11:41:00+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/combien-coute-un-robot/combien-coute-un-robot-1-50eb8b66.png"
+    },
+    {
+      "id": "4cd16e58211ffa1bce6a8097c763a0a1",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "published": "2026-12-29T10:56:50+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "f1a7c267447370969f0865c7d824a1fc",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their ...",
+      "published": "2026-12-29T09:16:32+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "5a5fbec67f397526555aabc72118021d",
+      "title": "Une antenne Starlink piratée en direct au 40C3",
+      "link": "https://korben.info/starlink-terminal-40c3.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Deux étudiants ont piraté une antenne Starlink sans la toucher, via un accès réseau direct. La faille est corrigée depuis mars, mais vérifiez un kit resté longtemps éteint.",
+      "published": "2026-12-29T08:40:14+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/starlink-terminal-40c3/starlink-terminal-40c3-1-06b51c7c.png"
+    },
+    {
+      "id": "bea97b4f51eb374fad0b02c96a873f58",
+      "title": "Votre iPhone se remplit tout seul ? Jetez un œil à vos AirPods Pro 3",
+      "link": "https://korben.info/airpods-pro-3-bug-stockage-iphone.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Des iPhone entassent des copies du firmware des AirPods Pro 3 dans leurs « Données système ». Voici comment voir si le vôtre est touché, et ce que coûte la parade.",
+      "published": "2026-12-29T08:23:05+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/airpods-pro-3-bug-stockage-iphone/airpods-pro-3-bug-stockage-iphone-1-4156389d.png"
+    },
+    {
+      "id": "983a3c68eb4b454f7168ea6af91e2ead",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "published": "2026-12-29T08:14:58+00:00",
+      "source": "Bleeping Computer",
+      "category": "cybersecurite",
+      "image": ""
+    },
+    {
+      "id": "5ebb1e7adc16441c073d4d85ebf0ab59",
+      "title": "J'ai testé Tinydroid, le Wine des applis Android",
+      "link": "https://korben.info/tinydroid-applis-android-50-mo.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Tinydroid lance des applis Android 11 sous Windows et Linux sans émuler un téléphone. Sur six applis libres essayées, quatre ont pris moins de 40 Mo de RAM, hors navigateur.",
+      "published": "2026-12-29T08:04:52+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/tinydroid-applis-android-50-mo/tinydroid-applis-android-50-mo-1-5c00e0fd.png"
+    },
+    {
+      "id": "8c243a7892e669989fd55d0e3b042bde",
+      "title": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
+      "link": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/",
+      "summary": "Comment faire disparaître la pop-up \"Un problème logiciel a été détecté\" qui s'affiche au démarrage d'Ubuntu ? Et quel est le rôle du programme Apport ? Le post Ubuntu : supprimer la pop-up « Problème logiciel détecté...",
+      "published": "2026-12-29T08:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "reseau",
+      "image": ""
+    },
+    {
+      "id": "0bdbf709f8690c9bd8c858cbe70706f8",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score...",
+      "published": "2026-12-29T07:50:25+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg"
+    },
+    {
+      "id": "427b2c0f3f71e8ef5d6429d4cc5d38c2",
+      "title": "Unreal Tournament 99 revient dans le navigateur",
+      "link": "https://korben.info/remake-unreal-tournament-99.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Project Tournament refait UT99 gratuitement, jouable sur ordinateur dans Chrome ou Edge avec WebGPU. Dans les fichiers de la version navigateur, 31 cartes d'époque, mais ni Phobos ni Coret.",
+      "published": "2026-12-29T07:43:16+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/remake-unreal-tournament-99/remake-unreal-tournament-99-1-acf4422c.png"
+    },
+    {
+      "id": "5317e2c72b26dd3e0f8fc51e258f044d",
+      "title": "Qu'est-ce que je fais en ce moment ?",
+      "link": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Dernière mise à jour : 29 décembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. Salut tout le monde, Alors faut pas oublier que le vrai titre de cette page c'est quand même \"Qu'est-ce que ...",
+      "published": "2026-12-29T07:38:27+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/now/now-1-1013906a.png"
+    },
+    {
+      "id": "e6b306e4c73c073b762ab7f990e3cee1",
+      "title": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
+      "link": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Rclip retrouve vos photos d'après ce qu'on voit dessus, en local et depuis le terminal. La version 5 est bien plus rapide et voit bien mieux les bords de vos photos. Installation, commandes, et mon test qui montre pou...",
+      "published": "2026-12-29T07:26:22+00:00",
+      "source": "Korben",
+      "category": "outils",
+      "image": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle-1-24a764cb.webp"
+    },
+    {
+      "id": "97e45b52d05febb3892744050de86d68",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerabi...",
+      "published": "2026-12-29T04:18:04+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg"
+    },
+    {
+      "id": "89a76c957d1cd669362457c0e5d8a496",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that ...",
+      "published": "2026-12-29T04:07:44+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png"
+    },
+    {
+      "id": "ddc67a7356079d43d8456a699a78aefa",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers,...",
+      "published": "2026-12-29T03:48:40+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg"
+    },
+    {
+      "id": "0af2002012c84619b88521922ef81364",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, ver...",
+      "published": "2026-12-29T03:36:54+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg"
+    },
+    {
+      "id": "f94b74782af2125fab06fd1d8981da63",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, an...",
+      "published": "2026-12-29T03:18:00+00:00",
+      "source": "The Hacker News",
+      "category": "cybersecurite",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png"
+    },
     {
       "id": "264522e63f7bb818a1b3deee43f5d70e",
       "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
@@ -63,16 +313,6 @@
       "image": ""
     },
     {
-      "id": "257aeb3a1b682c22d5a1d6beeefe1ccf",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks th...",
-      "published": "2026-12-28T17:00:39+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png"
-    },
-    {
       "id": "0c6ac564a4f18140b969aeb04737fd77",
       "title": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",
       "link": "https://www.it-connect.fr/tuto-proxmox-backup-server/",
@@ -81,46 +321,6 @@
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
-    },
-    {
-      "id": "e03e8ba4c53380611c0f7a4cddf74ef9",
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal cre...",
-      "published": "2026-12-28T16:27:40+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg"
-    },
-    {
-      "id": "3dae958e581fb283c9d864b44dee4daa",
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took...",
-      "published": "2026-12-28T16:09:24+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg"
-    },
-    {
-      "id": "3c16bd4c6b36e9f5fb94b190abbb8042",
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware ...",
-      "published": "2026-12-28T16:04:50+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC95KY9wI6LrWqfzAPLD3F5NRr5a7u2vLJEAkKc6Dv8oFwypHHzSHjNgSXZ7R8tUY-HkQL-pRk5pyNlKBdGPfOZdSRUlAxQUP115Ppe_zAWclyhZuvsTUGtELkL3loW2WzDoFn60ZZgNS-laNDtBNI81iWmdLp03e6oHS8mKSco3TuGmm_eBoVYboun7Pl/s1600/npm-svg.jpg"
-    },
-    {
-      "id": "aa9a0cc138866f548c675d7653bdf002",
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar move...",
-      "published": "2026-12-28T15:47:05+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
     },
     {
       "id": "688f84d04c7b09f46dcfdb55ef356a4d",
@@ -173,46 +373,6 @@
       "image": ""
     },
     {
-      "id": "bc24a7eb8d0f524cdf4d325e1a2aa25d",
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-      "published": "2026-12-28T13:28:56+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "a6aa629bbfeb2a75efe7f50b37751ec5",
-      "title": "Mario saute et c'est l'IA qui pilote",
-      "link": "https://korben.info/reseaux-neurones-super-mario-bros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Will Echols a glissé un réseau de neurones dans la mémoire de Super Mario Bros. en passant par les ports manette. Mario finit le monde 1-1 tout seul, sur émulateur.",
-      "published": "2026-12-28T13:04:39+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/reseaux-neurones-super-mario-bros/reseaux-neurones-super-mario-bros-1-ca377327.png"
-    },
-    {
-      "id": "6e9870a8daf9bc5b3c59760cdf1d5efd",
-      "title": "Shellvetica - La police qui répond à vos commandes Unix",
-      "link": "https://korben.info/shellvetica-unix-police-truetype.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Tapez une commande et la police dessine la réponse. Shellvetica simule un petit Unix, et la démo s'essaie depuis une page web, sans rien installer.",
-      "published": "2026-12-28T12:50:21+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/shellvetica-unix-police-truetype/shellvetica-unix-police-truetype-1-6b3ae400.png"
-    },
-    {
-      "id": "a012c44cd9a46562f218c68ca47a4e36",
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-      "published": "2026-12-28T12:23:41+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
       "id": "aa89fcd1b0b176aaf7bf66721d0aa843",
       "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
       "link": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
@@ -221,26 +381,6 @@
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
-    },
-    {
-      "id": "63f36a1e59203b54815f3fc6fcba7c89",
-      "title": "Windows 3.1 - Le code source a fuité",
-      "link": "https://korben.info/windows-3-1-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Un CD présenté comme le code source de Windows 3.1 pour OS/2 est en ligne. Des bidouilleurs l'ont déjà compilé, mais il reste sous copyright.",
-      "published": "2026-12-28T08:44:53+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/windows-3-1-code-source-fuite/windows-3-1-code-source-fuite-1-88f095a9.png"
-    },
-    {
-      "id": "34aa5239ff861dd3210e04bad4be89ec",
-      "title": "Odysseus - Retrouvez les colonnes du Finder sous Linux",
-      "link": "https://korben.info/odysseus-gestionnaire-fichiers-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Odysseus combine l'allure de Nautilus, la vue en colonnes du Finder et un double panneau. Le projet est tout jeune : commencez par des copies.",
-      "published": "2026-12-28T08:08:30+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/odysseus-gestionnaire-fichiers-linux/odysseus-gestionnaire-fichiers-linux-1-29806c7f.png"
     },
     {
       "id": "90335adf06962fbd8893e763de804cca",
@@ -253,16 +393,6 @@
       "image": ""
     },
     {
-      "id": "f3ebb2b4c6395624ffd974410d024d6e",
-      "title": "Dope OS - Doom dans un GIF, et comment y mettre votre jeu",
-      "link": "https://korben.info/dope-os-linux-doom-gif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Renommez le GIF de Dope OS en .html et un Linux avec Doom démarre dans votre navigateur. Voici comment mettre votre programme dans un GIF, mini-jeu Korben à l'appui.",
-      "published": "2026-12-28T07:44:27+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/dope-os-linux-doom-gif/dope-os-linux-doom-gif-1-be509b98.png"
-    },
-    {
       "id": "f2837e32e0ea54f4a28d170656805be0",
       "title": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
       "link": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
@@ -271,136 +401,6 @@
       "source": "IT-Connect",
       "category": "reseau",
       "image": ""
-    },
-    {
-      "id": "d0d70e0f4e27bbb504dd369b45b27dcf",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without fir...",
-      "published": "2026-12-28T05:46:55+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg"
-    },
-    {
-      "id": "9ef13ad7cc4e6b0f479493f4e9cebd77",
-      "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
-      "link": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
-      "summary": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer. Le post authentik (CVE-2026-160086) : des exploits circulent, avez-vous in...",
-      "published": "2026-12-28T05:00:00+00:00",
-      "source": "IT-Connect",
-      "category": "reseau",
-      "image": ""
-    },
-    {
-      "id": "7ff05b64d2f3351c11ea8879fcdb9953",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where i...",
-      "published": "2026-12-28T04:34:56+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg"
-    },
-    {
-      "id": "b132ee598b11179be7f85e7975e8ecae",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.1...",
-      "published": "2026-12-28T04:16:20+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg"
-    },
-    {
-      "id": "f9ba21a1198056f375a68763d6d296bc",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security com...",
-      "published": "2026-12-28T03:49:24+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg"
-    },
-    {
-      "id": "b7039e684f7c6ef0713903857f95aa8f",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict mo...",
-      "published": "2026-12-28T03:04:29+00:00",
-      "source": "The Hacker News",
-      "category": "cybersecurite",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg"
-    },
-    {
-      "id": "41c92a4d6119cbf7e824b6438c8b1ba8",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-      "published": "2026-12-27T16:40:59+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "fbd477843fa87354d0968465b9129b1a",
-      "title": "Caviar - Censurez vos PDF sans laisser le texte dessous",
-      "link": "https://korben.info/caviar-caviardage-pdf-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Un rectangle noir dessiné sur un PDF peut laisser le texte copiable. Caviar refait chaque page en image sur Mac, mais la relecture vous revient.",
-      "published": "2026-12-27T16:34:26+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/caviar-caviardage-pdf-mac/caviar-caviardage-pdf-mac-1-b4eab8fd.png"
-    },
-    {
-      "id": "a95c607756da0ce39d20d0ec57005fc6",
-      "title": "eMule Qt - Le Low ID n'est plus une fatalité",
-      "link": "https://korben.info/emule-qt-nat-traversal.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Ce portage d'eMule relie deux clients Low ID compatibles sans ouvrir de port. Si vous y ajoutez un compte premium d'hébergeur, une case est à décocher.",
-      "published": "2026-12-27T16:04:15+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/emule-qt-nat-traversal/emule-qt-nat-traversal-1-0fe27d47.webp"
-    },
-    {
-      "id": "7ebb91e14fbc3af3f2d799ed1c47c870",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-      "published": "2026-12-27T15:37:46+00:00",
-      "source": "Bleeping Computer",
-      "category": "cybersecurite",
-      "image": ""
-    },
-    {
-      "id": "9652a173fe20bd0bc676af0b3cc29caf",
-      "title": "Steamgrator - Dark Souls III PC tourne sur une Switch 2 débridée",
-      "link": "https://korben.info/steamgrator-switch-2-steam.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Steamgrator connecte une Switch 2 débridée à Steam et lance certains jeux PC, dont Dark Souls III. Le jailbreak ns2jb exige un firmware 23.0.0 ou 23.0.1.",
-      "published": "2026-12-27T11:00:00+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/steamgrator-switch-2-steam/steamgrator-switch-2-steam-1-ffa6d980.png"
-    },
-    {
-      "id": "8ced7241bb914350c134ab0208b9c493",
-      "title": "GTA San Andreas sur New 3DS - La 3D se paie en fluidité",
-      "link": "https://korben.info/gta-san-andreas-new-3ds.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Un portage natif fait tourner San Andreas sur New 3DS modifiée, à 30 images par seconde maximum. Avec la 3D, ce plafond peut descendre à 20.",
-      "published": "2026-12-27T09:01:00+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/gta-san-andreas-new-3ds/gta-san-andreas-new-3ds-1-763f6e3b.png"
-    },
-    {
-      "id": "857517fa7202d581114d2a6852ddf8ca",
-      "title": "EZTV piraté - Si vous téléchargez un épisode en .zip, ne l'ouvrez surtout pas",
-      "link": "https://korben.info/eztv-pirate-malware-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Sur le site de torrents EZTV, la plupart des liens contrôlés mènent à un ZIP piégé pour Windows. Comment le repérer, et que faire si vous avez lancé le programme.",
-      "published": "2026-12-27T08:46:48+00:00",
-      "source": "Korben",
-      "category": "outils",
-      "image": "https://korben.info/eztv-pirate-malware-windows/eztv-pirate-malware-windows-1-ebca9a6c.png"
     },
     {
       "id": "b11513d3f0bbc2993b629e28c6e76de5",
